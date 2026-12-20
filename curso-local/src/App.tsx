@@ -3563,6 +3563,18 @@ export function App() {
 function Course({ initial }: { initial: CourseState }) {
   const [course, setCourse] = useState<CourseState>(initial);
   const [saveStatus, setSaveStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [navOpen, setNavOpen] = useState<boolean>(() => {
+    try {
+      const saved = window.localStorage.getItem("curso-nav-aberta");
+      if (saved !== null) return saved === "1";
+    } catch { /* sem localStorage: usa o padrão por largura */ }
+    return window.innerWidth >= 768;
+  });
+  const toggleNav = () =>
+    setNavOpen((open) => {
+      try { window.localStorage.setItem("curso-nav-aberta", open ? "0" : "1"); } catch { /* ignora */ }
+      return !open;
+    });
   const firstRender = useRef(true);
 
   const save = useMutation({
@@ -3611,14 +3623,34 @@ function Course({ initial }: { initial: CourseState }) {
   );
 
   const goChapter = (chapter: number) => {
+    if (window.innerWidth < 768) setNavOpen(false);
     setCourse((c) => ({ ...c, chapter }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
-    <div className="min-h-screen">
-      <div className="mx-auto max-w-3xl px-4 pt-5">
-        <nav aria-label="Capítulos do curso" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+    <div className="flex min-h-screen items-start">
+      <aside
+        className={`sticky top-0 flex h-screen shrink-0 flex-col overflow-y-auto border-r border-[var(--border)] bg-[var(--surface)] px-2 py-3 transition-[width] duration-200 ${navOpen ? "w-64 max-md:fixed max-md:left-0 max-md:top-0 max-md:z-40 max-md:shadow-2xl" : "w-14"}`}
+      >
+        <div className={`mb-3 flex items-center gap-2 ${navOpen ? "justify-between px-1" : "justify-center"}`}>
+          {navOpen && (
+            <span className="font-[family-name:var(--font-mono)] text-xs font-bold uppercase tracking-widest text-[var(--accent)]">
+              Capítulos
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={toggleNav}
+            aria-expanded={navOpen}
+            aria-label={navOpen ? "Recolher coluna de capítulos" : "Expandir coluna de capítulos"}
+            title={navOpen ? "Recolher" : "Expandir capítulos"}
+            className="rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 font-[family-name:var(--font-mono)] text-sm font-bold text-[var(--text)]"
+          >
+            {navOpen ? "«" : "☰"}
+          </button>
+        </div>
+        <nav aria-label="Capítulos do curso" className="flex flex-col gap-2">
           {(
             [
               [1, "Capítulo 1", "Sistema, não modelo", pct1],
@@ -3643,32 +3675,45 @@ function Course({ initial }: { initial: CourseState }) {
               key={n}
               type="button"
               aria-current={course.chapter === n ? "page" : undefined}
+              aria-label={`${label}: ${title} (${pct}%)`}
+              title={`${label} — ${title} · ${pct}%`}
               onClick={() => goChapter(n)}
-              className={`rounded-[var(--radius)] border px-3.5 py-3 text-left ${
+              className={`rounded-[var(--radius)] border text-left ${navOpen ? "px-3.5 py-3" : "px-0 py-2.5 text-center"} ${
                 course.chapter === n
                   ? "border-[var(--amber)] bg-[var(--amber-bg)]"
-                  : "border-[var(--border)] bg-[var(--surface)]"
+                  : "border-[var(--border)] bg-[var(--bg)]"
               }`}
             >
-              <span className="block font-[family-name:var(--font-mono)] text-xs font-bold tracking-widest text-[var(--accent)]">
-                {label.toUpperCase()} · {pct}%{pct === 100 ? " ✓" : ""}
-              </span>
-              <span className="mt-0.5 block font-[family-name:var(--font-display)] text-sm font-bold leading-snug text-[var(--text)]">
-                {title}
-              </span>
+              {navOpen ? (
+                <>
+                  <span className="block font-[family-name:var(--font-mono)] text-xs font-bold tracking-widest text-[var(--accent)]">
+                    {label.toUpperCase()} · {pct}%{pct === 100 ? " ✓" : ""}
+                  </span>
+                  <span className="mt-0.5 block font-[family-name:var(--font-display)] text-sm font-bold leading-snug text-[var(--text)]">
+                    {title}
+                  </span>
+                </>
+              ) : (
+                <span className="block font-[family-name:var(--font-mono)] text-sm font-bold text-[var(--accent)]">
+                  {n === 16 ? "✓" : n}
+                </span>
+              )}
             </button>
           ))}
         </nav>
-        <p className="mt-2 text-right font-[family-name:var(--font-mono)] text-xs text-[var(--dim)]" role="status">
-          {saveStatus === "saving"
-            ? "salvando…"
-            : saveStatus === "saved"
-              ? "progresso salvo ✓"
-              : saveStatus === "error"
-                ? "erro ao salvar"
-                : "progresso salvo por capítulo"}
-        </p>
-      </div>
+        {navOpen && (
+          <p className="mt-3 px-1 font-[family-name:var(--font-mono)] text-xs text-[var(--dim)]" role="status">
+            {saveStatus === "saving"
+              ? "salvando…"
+              : saveStatus === "saved"
+                ? "progresso salvo ✓"
+                : saveStatus === "error"
+                  ? "erro ao salvar"
+                  : "progresso salvo por capítulo"}
+          </p>
+        )}
+      </aside>
+      <div className="min-w-0 flex-1 pt-5">
       {course.chapter === 1 ? (
         <ChapterOne
           state={course.cap1}
@@ -3717,6 +3762,7 @@ function Course({ initial }: { initial: CourseState }) {
           ) : null,
         )
       )}
+      </div>
     </div>
   );
 }
