@@ -1,0 +1,8 @@
+{
+  "description": "Curso interativo de arquitetura de IA agêntica completo: capítulos 1 a 15 jogáveis com diagramas, vídeos com conteúdo por bloco, quizzes, cenários de decisão e laboratórios corrigidos (loop, ferramentas, contexto, memória, RAG, subagentes, aprovação, evals, tracing, roteamento com A/B de custo, interface, deploy always-on e benchmark final em 2 rodadas), com tela de conclusão e progresso salvo por capítulo.",
+  "entry": "client/dist/index.html",
+  "name": "Curso Interativo de Arquitetura de IA",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "curso-interativo-de-arquitetura-de-ia"
+}
