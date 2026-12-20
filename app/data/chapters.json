@@ -1,0 +1,4273 @@
+{
+ "course": "Curso de Arquitetura de IA Agêntica",
+ "chapters": [
+  {
+   "id": 1,
+   "module": 0,
+   "title": "Fundamentos: sistema, não modelo",
+   "prereq": "Python intermediário, Git, linha de comando, noção de API HTTP",
+   "objective": "Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+   "concepts": [
+    "Problema-pessoa-tarefa",
+    "engenharia de IA aplicada",
+    "sistema vs modelo",
+    "anti-hype",
+    "responsabilidade vertical"
+   ],
+   "piece": "Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+   "exercise": "",
+   "acceptance": "README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Um agente útil é principalmente…",
+    "options": [
+     "O sistema ao redor do modelo, com verificação",
+     "Só o modelo mais forte",
+     "Um prompt gigante"
+    ],
+    "answer": 0,
+    "why": "O modelo propõe; o harness executa, limita e verifica."
+   },
+   "diagram": [
+    {
+     "label": "Usuário",
+     "explain": "Usuário: etapa do fluxo deste capítulo. Objetivo: Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    },
+    {
+     "label": "Harness",
+     "explain": "Harness: etapa do fluxo deste capítulo. Objetivo: Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    },
+    {
+     "label": "Modelo",
+     "explain": "Modelo: etapa do fluxo deste capítulo. Objetivo: Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    },
+    {
+     "label": "Ferramentas",
+     "explain": "Ferramentas: etapa do fluxo deste capítulo. Objetivo: Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    },
+    {
+     "label": "Verificação",
+     "explain": "Verificação: etapa do fluxo deste capítulo. Objetivo: Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    },
+    {
+     "label": "Entrega",
+     "explain": "Entrega: etapa do fluxo deste capítulo. Objetivo: Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    }
+   ],
+   "videos": [
+    {
+     "title": "The ONLY AI framework that matters",
+     "url": "https://www.youtube.com/watch?v=E3TApYXmAa4",
+     "minutes": 23,
+     "summary": "Neste vídeo: Problema-pessoa-tarefa. Relacione com o objetivo do capítulo — Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "concepts": [
+      {
+       "name": "Problema-pessoa-tarefa",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+      "Critério que prova que funcionou: README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     ],
+     "checklist": [
+      "Consigo explicar: Problema-pessoa-tarefa",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 1?",
+      "options": [
+       "Problema-pessoa-tarefa",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+     }
+    },
+    {
+     "title": "What is Applied AI Engineering?",
+     "url": "https://www.youtube.com/watch?v=R466cydxUJ8",
+     "minutes": 23,
+     "summary": "Neste vídeo: engenharia de IA aplicada. Relacione com o objetivo do capítulo — Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "concepts": [
+      {
+       "name": "engenharia de IA aplicada",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+      "Critério que prova que funcionou: README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     ],
+     "checklist": [
+      "Consigo explicar: engenharia de IA aplicada",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 1?",
+      "options": [
+       "engenharia de IA aplicada",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+     }
+    },
+    {
+     "title": "How to be a GOOD AI Engineer",
+     "url": "https://www.youtube.com/watch?v=wA3fhonKEyw",
+     "minutes": 18,
+     "summary": "Neste vídeo: sistema vs modelo. Relacione com o objetivo do capítulo — Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "concepts": [
+      {
+       "name": "sistema vs modelo",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+      "Critério que prova que funcionou: README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     ],
+     "checklist": [
+      "Consigo explicar: sistema vs modelo",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 1?",
+      "options": [
+       "sistema vs modelo",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+     }
+    },
+    {
+     "title": "Engenharia de IA: O Manual para Parar de Brincar",
+     "url": "https://www.youtube.com/watch?v=qJeDPgTEfp0",
+     "minutes": 23,
+     "summary": "Neste vídeo: anti-hype. Relacione com o objetivo do capítulo — Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "concepts": [
+      {
+       "name": "anti-hype",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+      "Critério que prova que funcionou: README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     ],
+     "checklist": [
+      "Consigo explicar: anti-hype",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 1?",
+      "options": [
+       "anti-hype",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+     }
+    },
+    {
+     "title": "3 Lies About AI Systems | Avoid or Fail",
+     "url": "https://www.youtube.com/watch?v=CmAKg5DrHhM",
+     "minutes": 19,
+     "summary": "Neste vídeo: responsabilidade vertical. Relacione com o objetivo do capítulo — Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "concepts": [
+      {
+       "name": "responsabilidade vertical",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+      "Critério que prova que funcionou: README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     ],
+     "checklist": [
+      "Consigo explicar: responsabilidade vertical",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 1?",
+      "options": [
+       "responsabilidade vertical",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+     }
+    },
+    {
+     "title": "COMO CONSTRUIR AGENTES DE IA (sem hype)",
+     "url": "https://www.youtube.com/watch?v=o1BqdXblTeo",
+     "minutes": 27,
+     "summary": "Neste vídeo: Problema-pessoa-tarefa. Relacione com o objetivo do capítulo — Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "concepts": [
+      {
+       "name": "Problema-pessoa-tarefa",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+      "Critério que prova que funcionou: README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     ],
+     "checklist": [
+      "Consigo explicar: Problema-pessoa-tarefa",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 1?",
+      "options": [
+       "Problema-pessoa-tarefa",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões)."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões). Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+     "Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+     "README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 1",
+    "task": "",
+    "acceptance": "README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 1?",
+     "options": [
+      "Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Enquadrar o agente de programação como sistema de engenharia aplicado a um problema, não como chatbot."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "README versionado com problema/métrica/riscos; nenhuma chamada a LLM ainda; revisão por checklist do módulo.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 2,
+   "module": 1,
+   "title": "Especificação e arquitetura: harness, framework, runtime",
+   "prereq": "Módulo 0",
+   "objective": "Especificar antes de codar e escolher camadas sem ser refém de framework.",
+   "concepts": [
+    "SDD",
+    "intenção→especificação",
+    "harness vs framework vs runtime",
+    "LangChain vs LangGraph",
+    "fundamentos antes de framework"
+   ],
+   "piece": "SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+   "exercise": "",
+   "acceptance": "SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Fundamentos: sistema, não modelo): qual era a peça construída?",
+    "options": [
+     "Repositório do projeto final com README de problema, usuário, tarefa, métrica de sucesso e ADR-001 (decisões).",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Especificação",
+     "explain": "Especificação: etapa do fluxo deste capítulo. Objetivo: Especificar antes de codar e escolher camadas sem ser refém de framework."
+    },
+    {
+     "label": "Harness",
+     "explain": "Harness: etapa do fluxo deste capítulo. Objetivo: Especificar antes de codar e escolher camadas sem ser refém de framework."
+    },
+    {
+     "label": "Framework",
+     "explain": "Framework: etapa do fluxo deste capítulo. Objetivo: Especificar antes de codar e escolher camadas sem ser refém de framework."
+    },
+    {
+     "label": "Runtime",
+     "explain": "Runtime: etapa do fluxo deste capítulo. Objetivo: Especificar antes de codar e escolher camadas sem ser refém de framework."
+    },
+    {
+     "label": "Modelo",
+     "explain": "Modelo: etapa do fluxo deste capítulo. Objetivo: Especificar antes de codar e escolher camadas sem ser refém de framework."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Is Spec-Driven Development the Way Forward?",
+     "url": "https://www.youtube.com/watch?v=DJE0LL0CuUQ",
+     "minutes": 9,
+     "summary": "Neste vídeo: SDD. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "SDD",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: SDD",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "SDD",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "If AI writes code, what is YOUR job?",
+     "url": "https://www.youtube.com/watch?v=j3Hg_GrUhRA",
+     "minutes": 43,
+     "summary": "Neste vídeo: intenção→especificação. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "intenção→especificação",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: intenção→especificação",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "intenção→especificação",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "The Architecture Guide for AI Agents in 2026 (Which one to choose?)",
+     "url": "https://www.youtube.com/watch?v=2AGkhMnh4ZU",
+     "minutes": 22,
+     "summary": "Neste vídeo: harness vs framework vs runtime. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "harness vs framework vs runtime",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: harness vs framework vs runtime",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "harness vs framework vs runtime",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "The Secret of Claude Code is not the Model (Agent Harness)",
+     "url": "https://www.youtube.com/watch?v=fVdXQR4ctTo",
+     "minutes": 23,
+     "summary": "Neste vídeo: LangChain vs LangGraph. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "LangChain vs LangGraph",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: LangChain vs LangGraph",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "LangChain vs LangGraph",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "Crie Agentes de IA (Sem ser Refém de Frameworks)",
+     "url": "https://www.youtube.com/watch?v=KqPUG2wfLDg",
+     "minutes": 18,
+     "summary": "Neste vídeo: fundamentos antes de framework. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "fundamentos antes de framework",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: fundamentos antes de framework",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "fundamentos antes de framework",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "Agno is good. Ignore it (For now)",
+     "url": "https://www.youtube.com/watch?v=3T-0zaHdxok",
+     "minutes": 27,
+     "summary": "Neste vídeo: SDD. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "SDD",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: SDD",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "SDD",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "LangChain 1.0: Start Fast, Customize Without Limits",
+     "url": "https://www.youtube.com/watch?v=BLgkYCNLSCs",
+     "minutes": 15,
+     "summary": "Neste vídeo: intenção→especificação. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "intenção→especificação",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: intenção→especificação",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "intenção→especificação",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    },
+    {
+     "title": "LANGCHAIN or LANGGRAPH. Which one to use? (Definitive guide)",
+     "url": "https://www.youtube.com/watch?v=95P8eGRAeGg",
+     "minutes": 14,
+     "summary": "Neste vídeo: harness vs framework vs runtime. Relacione com o objetivo do capítulo — Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "concepts": [
+      {
+       "name": "harness vs framework vs runtime",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+      "Critério que prova que funcionou: SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     ],
+     "checklist": [
+      "Consigo explicar: harness vs framework vs runtime",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 2?",
+      "options": [
+       "harness vs framework vs runtime",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+     "Especificar antes de codar e escolher camadas sem ser refém de framework.",
+     "SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 2",
+    "task": "",
+    "acceptance": "SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 2?",
+     "options": [
+      "Especificar antes de codar e escolher camadas sem ser refém de framework.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Especificar antes de codar e escolher camadas sem ser refém de framework."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "SPEC aprovada por rubrica (escopo, limites, aceite); diagrama coerente com a stack; testes de fumaça do esqueleto verdes.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 3,
+   "module": 2,
+   "title": "O loop do agente: workflow, ReAct e verificação",
+   "prereq": "Módulos 0–1 (spec e esqueleto)",
+   "objective": "Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+   "concepts": [
+    "Workflow vs agente",
+    "ReAct",
+    "loop engineering",
+    "planner/verifier",
+    "rubricas",
+    "grafo de estados"
+   ],
+   "piece": "Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+   "exercise": "",
+   "acceptance": "5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Especificação e arquitetura: harness, framework, runtime): qual era a peça construída?",
+    "options": [
+     "SPEC.md do agente (requisitos funcionais, não-funcionais, limites) + diagrama de camadas harness/framework/runtime + esqueleto de pacotes.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Perceber",
+     "explain": "Perceber: etapa do fluxo deste capítulo. Objetivo: Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    },
+    {
+     "label": "Decidir",
+     "explain": "Decidir: etapa do fluxo deste capítulo. Objetivo: Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    },
+    {
+     "label": "Agir",
+     "explain": "Agir: etapa do fluxo deste capítulo. Objetivo: Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    },
+    {
+     "label": "Observar",
+     "explain": "Observar: etapa do fluxo deste capítulo. Objetivo: Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    },
+    {
+     "label": "Verificar",
+     "explain": "Verificar: etapa do fluxo deste capítulo. Objetivo: Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    },
+    {
+     "label": "Encerrar tipado",
+     "explain": "Encerrar tipado: etapa do fluxo deste capítulo. Objetivo: Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Agentes de IA vs Workflows: Qual Gera RESULTADO HOJE? (4 Exemplos práticos)",
+     "url": "https://www.youtube.com/watch?v=1B1KHOeEpAQ",
+     "minutes": 25,
+     "summary": "Neste vídeo: Workflow vs agente; rubricas. Relacione com o objetivo do capítulo — Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+     "concepts": [
+      {
+       "name": "Workflow vs agente",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+      },
+      {
+       "name": "rubricas",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+      "Critério que prova que funcionou: 5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução."
+     ],
+     "checklist": [
+      "Consigo explicar: Workflow vs agente",
+      "Consigo explicar: rubricas",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 3?",
+      "options": [
+       "Workflow vs agente",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+     }
+    },
+    {
+     "title": "NOVA ERA dos Agentes de IA: SAIA do básico com Langgraph (Guia Prático)",
+     "url": "https://www.youtube.com/watch?v=9bSzZ-9eUkM",
+     "minutes": 20,
+     "summary": "Neste vídeo: ReAct; grafo de estados. Relacione com o objetivo do capítulo — Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+     "concepts": [
+      {
+       "name": "ReAct",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+      },
+      {
+       "name": "grafo de estados",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+      "Critério que prova que funcionou: 5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução."
+     ],
+     "checklist": [
+      "Consigo explicar: ReAct",
+      "Consigo explicar: grafo de estados",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 3?",
+      "options": [
+       "ReAct",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+     }
+    },
+    {
+     "title": "CRIE seu Agente de IA Profissional  - Da Ideia à Nuvem (Masterclass)",
+     "url": "https://www.youtube.com/watch?v=ObX84gnxdHM",
+     "minutes": 33,
+     "summary": "Neste vídeo: loop engineering. Relacione com o objetivo do capítulo — Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+     "concepts": [
+      {
+       "name": "loop engineering",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+      "Critério que prova que funcionou: 5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução."
+     ],
+     "checklist": [
+      "Consigo explicar: loop engineering",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 3?",
+      "options": [
+       "loop engineering",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+     }
+    },
+    {
+     "title": "Loop Engineering is not Vibe Coding: it's Agent with verification.",
+     "url": "https://www.youtube.com/watch?v=ij9a55_rib4",
+     "minutes": 16,
+     "summary": "Neste vídeo: planner/verifier. Relacione com o objetivo do capítulo — Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+     "concepts": [
+      {
+       "name": "planner/verifier",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+      "Critério que prova que funcionou: 5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução."
+     ],
+     "checklist": [
+      "Consigo explicar: planner/verifier",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 3?",
+      "options": [
+       "planner/verifier",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+     "Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+     "5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — 5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 3",
+    "task": "",
+    "acceptance": "5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 3?",
+     "options": [
+      "Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Construir o núcleo: loop perceber→decidir→agir→observar com critério de saída."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "5/5 cenários com encerramento tipado; nenhum loop infinito (timeout provado); transcript gravado por execução.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 4,
+   "module": 3,
+   "title": "Ferramentas de código e MCP",
+   "prereq": "Módulo 2 (loop)",
+   "objective": "Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas.",
+   "concepts": [
+    "Tool calling",
+    "schemas estritos",
+    "observação estruturada",
+    "MCP (servidor/cliente)",
+    "harness própria vs vendor lock-in"
+   ],
+   "piece": "Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.",
+   "exercise": "",
+   "acceptance": "Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (O loop do agente: workflow, ReAct e verificação): qual era a peça construída?",
+    "options": [
+     "Loop do agente em LangGraph com estado tipado, limite de iterações, encerramento tipado (done/blocked/failed) e um verifier simples.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Agente",
+     "explain": "Agente: etapa do fluxo deste capítulo. Objetivo: Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas."
+    },
+    {
+     "label": "Schema da ferramenta",
+     "explain": "Schema da ferramenta: etapa do fluxo deste capítulo. Objetivo: Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas."
+    },
+    {
+     "label": "Guardrail",
+     "explain": "Guardrail: etapa do fluxo deste capítulo. Objetivo: Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas."
+    },
+    {
+     "label": "Ferramenta/MCP",
+     "explain": "Ferramenta/MCP: etapa do fluxo deste capítulo. Objetivo: Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas."
+    },
+    {
+     "label": "Observação",
+     "explain": "Observação: etapa do fluxo deste capítulo. Objetivo: Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Como CRIAR seu servidor MCP (Fácil)",
+     "url": "https://www.youtube.com/watch?v=ZqlpCliftQg",
+     "minutes": 23,
+     "summary": "Neste vídeo: Tool calling; MCP (servidor/cliente). Relacione com o objetivo do capítulo — Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas.",
+     "concepts": [
+      {
+       "name": "Tool calling",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+      },
+      {
+       "name": "MCP (servidor/cliente)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.",
+      "Critério que prova que funcionou: Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: Tool calling",
+      "Consigo explicar: MCP (servidor/cliente)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 4?",
+      "options": [
+       "Tool calling",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+     }
+    },
+    {
+     "title": "Your Vibe Coding, Your Rules",
+     "url": "https://www.youtube.com/watch?v=cCJtjjKyZ7M",
+     "minutes": 19,
+     "summary": "Neste vídeo: schemas estritos; harness própria vs vendor lock-in. Relacione com o objetivo do capítulo — Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas.",
+     "concepts": [
+      {
+       "name": "schemas estritos",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+      },
+      {
+       "name": "harness própria vs vendor lock-in",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.",
+      "Critério que prova que funcionou: Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: schemas estritos",
+      "Consigo explicar: harness própria vs vendor lock-in",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 4?",
+      "options": [
+       "schemas estritos",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+     }
+    },
+    {
+     "title": "Por que parei de Confiar em Benchmarks de LLMs (e o que Realmente Importa para Agentes de IA)",
+     "url": "https://www.youtube.com/watch?v=zzhEz8jkM1s",
+     "minutes": 18,
+     "summary": "Neste vídeo: observação estruturada. Relacione com o objetivo do capítulo — Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas.",
+     "concepts": [
+      {
+       "name": "observação estruturada",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.",
+      "Critério que prova que funcionou: Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: observação estruturada",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 4?",
+      "options": [
+       "observação estruturada",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.",
+     "Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas.",
+     "Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 4",
+    "task": "",
+    "acceptance": "Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 4?",
+     "options": [
+      "Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Dar mãos ao agente: ler, buscar, editar e testar código com contrato único de ferramentas."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Bug corrigido com diff mínimo e teste verde; ferramenta desconhecida/malformada vira observação, não crash; escape de path bloqueado em teste.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 5,
+   "module": 4,
+   "title": "Engenharia de contexto",
+   "prereq": "Módulo 3 (ferramentas)",
+   "objective": "Montar o contexto certo a cada passo sem estourar janela nem orçamento.",
+   "concepts": [
+    "Contexto como recurso",
+    "fraquezas da LLM",
+    "sumarização",
+    "seleção de arquivos",
+    "prompt caching (prefixo estável)"
+   ],
+   "piece": "Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.",
+   "exercise": "",
+   "acceptance": "Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Ferramentas de código e MCP): qual era a peça construída?",
+    "options": [
+     "Ferramentas list/read/search/edit/write/run_tests/git_diff confinadas ao workspace + servidor MCP expondo as mesmas ferramentas.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Histórico",
+     "explain": "Histórico: etapa do fluxo deste capítulo. Objetivo: Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    },
+    {
+     "label": "Compactação",
+     "explain": "Compactação: etapa do fluxo deste capítulo. Objetivo: Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    },
+    {
+     "label": "Seleção",
+     "explain": "Seleção: etapa do fluxo deste capítulo. Objetivo: Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    },
+    {
+     "label": "Janela de contexto",
+     "explain": "Janela de contexto: etapa do fluxo deste capítulo. Objetivo: Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    },
+    {
+     "label": "Cache",
+     "explain": "Cache: etapa do fluxo deste capítulo. Objetivo: Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    },
+    {
+     "label": "Modelo",
+     "explain": "Modelo: etapa do fluxo deste capítulo. Objetivo: Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Engenharia de Contexto: A Chave para Construir Agentes de IA que Realmente Funcionam (com exemplos)",
+     "url": "https://www.youtube.com/watch?v=aMJUnOeOs2k",
+     "minutes": 19,
+     "summary": "Neste vídeo: Contexto como recurso; seleção de arquivos. Relacione com o objetivo do capítulo — Montar o contexto certo a cada passo sem estourar janela nem orçamento.",
+     "concepts": [
+      {
+       "name": "Contexto como recurso",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+      },
+      {
+       "name": "seleção de arquivos",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.",
+      "Critério que prova que funcionou: Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar."
+     ],
+     "checklist": [
+      "Consigo explicar: Contexto como recurso",
+      "Consigo explicar: seleção de arquivos",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 5?",
+      "options": [
+       "Contexto como recurso",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+     }
+    },
+    {
+     "title": "Is your AI agent bad? You're not alone!",
+     "url": "https://www.youtube.com/watch?v=iXZ8xZeKKng",
+     "minutes": 18,
+     "summary": "Neste vídeo: fraquezas da LLM; prompt caching (prefixo estável). Relacione com o objetivo do capítulo — Montar o contexto certo a cada passo sem estourar janela nem orçamento.",
+     "concepts": [
+      {
+       "name": "fraquezas da LLM",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+      },
+      {
+       "name": "prompt caching (prefixo estável)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.",
+      "Critério que prova que funcionou: Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar."
+     ],
+     "checklist": [
+      "Consigo explicar: fraquezas da LLM",
+      "Consigo explicar: prompt caching (prefixo estável)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 5?",
+      "options": [
+       "fraquezas da LLM",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+     }
+    },
+    {
+     "title": "Prompt Caching: What It Is and How to Use It Correctly",
+     "url": "https://www.youtube.com/watch?v=65oPW7pf0VE",
+     "minutes": 12,
+     "summary": "Neste vídeo: sumarização. Relacione com o objetivo do capítulo — Montar o contexto certo a cada passo sem estourar janela nem orçamento.",
+     "concepts": [
+      {
+       "name": "sumarização",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.",
+      "Critério que prova que funcionou: Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar."
+     ],
+     "checklist": [
+      "Consigo explicar: sumarização",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 5?",
+      "options": [
+       "sumarização",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.",
+     "Montar o contexto certo a cada passo sem estourar janela nem orçamento.",
+     "Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 5",
+    "task": "",
+    "acceptance": "Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 5?",
+     "options": [
+      "Montar o contexto certo a cada passo sem estourar janela nem orçamento.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Montar o contexto certo a cada passo sem estourar janela nem orçamento."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Relatório com redução de tokens medida; tarefa continua verde; cache hit registrado quando o provedor suportar.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 6,
+   "module": 5,
+   "title": "Memória e sessões com Postgres",
+   "prereq": "Módulo 4",
+   "objective": "Persistir sessões e memória cross-thread do agente.",
+   "concepts": [
+    "Memória de thread vs cross-thread",
+    "Postgres-first",
+    "JSONB",
+    "embeddings para memória semântica",
+    "governança de dados"
+   ],
+   "piece": "Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.",
+   "exercise": "",
+   "acceptance": "Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Engenharia de contexto): qual era a peça construída?",
+    "options": [
+     "Context builder com orçamento de tokens, prefixo cacheável (system+ferramentas), compactação de histórico e medição de cache hit.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Sessão",
+     "explain": "Sessão: etapa do fluxo deste capítulo. Objetivo: Persistir sessões e memória cross-thread do agente."
+    },
+    {
+     "label": "Memória de thread",
+     "explain": "Memória de thread: etapa do fluxo deste capítulo. Objetivo: Persistir sessões e memória cross-thread do agente."
+    },
+    {
+     "label": "Postgres",
+     "explain": "Postgres: etapa do fluxo deste capítulo. Objetivo: Persistir sessões e memória cross-thread do agente."
+    },
+    {
+     "label": "Memória cross-thread",
+     "explain": "Memória cross-thread: etapa do fluxo deste capítulo. Objetivo: Persistir sessões e memória cross-thread do agente."
+    },
+    {
+     "label": "Recall/Delete",
+     "explain": "Recall/Delete: etapa do fluxo deste capítulo. Objetivo: Persistir sessões e memória cross-thread do agente."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Anthropic and the FUTURE of MEMORY in Agents (How I implement it)",
+     "url": "https://www.youtube.com/watch?v=1OEkjwmEOi8",
+     "minutes": 17,
+     "summary": "Neste vídeo: Memória de thread vs cross-thread; embeddings para memória semântica. Relacione com o objetivo do capítulo — Persistir sessões e memória cross-thread do agente.",
+     "concepts": [
+      {
+       "name": "Memória de thread vs cross-thread",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+      },
+      {
+       "name": "embeddings para memória semântica",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.",
+      "Critério que prova que funcionou: Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose."
+     ],
+     "checklist": [
+      "Consigo explicar: Memória de thread vs cross-thread",
+      "Consigo explicar: embeddings para memória semântica",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 6?",
+      "options": [
+       "Memória de thread vs cross-thread",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+     }
+    },
+    {
+     "title": "I BUILT an AI Agent that remembers EVERYTHING (GPT-4o mini + LangGraph)",
+     "url": "https://www.youtube.com/watch?v=ODzB91DWYPg",
+     "minutes": 20,
+     "summary": "Neste vídeo: Postgres-first; governança de dados. Relacione com o objetivo do capítulo — Persistir sessões e memória cross-thread do agente.",
+     "concepts": [
+      {
+       "name": "Postgres-first",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+      },
+      {
+       "name": "governança de dados",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.",
+      "Critério que prova que funcionou: Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose."
+     ],
+     "checklist": [
+      "Consigo explicar: Postgres-first",
+      "Consigo explicar: governança de dados",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 6?",
+      "options": [
+       "Postgres-first",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+     }
+    },
+    {
+     "title": "Postgres is ALL your AI needs",
+     "url": "https://www.youtube.com/watch?v=m-SqTgZDiAc",
+     "minutes": 18,
+     "summary": "Neste vídeo: JSONB. Relacione com o objetivo do capítulo — Persistir sessões e memória cross-thread do agente.",
+     "concepts": [
+      {
+       "name": "JSONB",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.",
+      "Critério que prova que funcionou: Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose."
+     ],
+     "checklist": [
+      "Consigo explicar: JSONB",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 6?",
+      "options": [
+       "JSONB",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.",
+     "Persistir sessões e memória cross-thread do agente.",
+     "Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 6",
+    "task": "",
+    "acceptance": "Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 6?",
+     "options": [
+      "Persistir sessões e memória cross-thread do agente.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Persistir sessões e memória cross-thread do agente."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Recall correto em sessão nova; delete comprovado; migração reproduzível via docker compose.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 7,
+   "module": 6,
+   "title": "RAG do repositório: busca híbrida e agêntica",
+   "prereq": "Módulos 4–5 (contexto e Postgres)",
+   "objective": "Recuperar código relevante melhor que grep ou embedding sozinhos.",
+   "concepts": [
+    "Indexação/chunking de código",
+    "busca semântica vs keyword",
+    "fusão híbrida",
+    "RAG agêntica",
+    "subagente explorador + filesystem virtual"
+   ],
+   "piece": "Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+   "exercise": "",
+   "acceptance": "Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Memória e sessões com Postgres): qual era a peça construída?",
+    "options": [
+     "Sessões persistentes + memória de projeto (convenções, decisões) em Postgres/pgvector, com busca e expiração.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Pergunta",
+     "explain": "Pergunta: etapa do fluxo deste capítulo. Objetivo: Recuperar código relevante melhor que grep ou embedding sozinhos."
+    },
+    {
+     "label": "BM25",
+     "explain": "BM25: etapa do fluxo deste capítulo. Objetivo: Recuperar código relevante melhor que grep ou embedding sozinhos."
+    },
+    {
+     "label": "Vetor pgvector",
+     "explain": "Vetor pgvector: etapa do fluxo deste capítulo. Objetivo: Recuperar código relevante melhor que grep ou embedding sozinhos."
+    },
+    {
+     "label": "Fusão RRF",
+     "explain": "Fusão RRF: etapa do fluxo deste capítulo. Objetivo: Recuperar código relevante melhor que grep ou embedding sozinhos."
+    },
+    {
+     "label": "Reranker",
+     "explain": "Reranker: etapa do fluxo deste capítulo. Objetivo: Recuperar código relevante melhor que grep ou embedding sozinhos."
+    },
+    {
+     "label": "Resposta citada",
+     "explain": "Resposta citada: etapa do fluxo deste capítulo. Objetivo: Recuperar código relevante melhor que grep ou embedding sozinhos."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Domine Seus Dados, Domine seu Agente de IA (RAG)",
+     "url": "https://www.youtube.com/watch?v=0tnjqwBiWik",
+     "minutes": 23,
+     "summary": "Neste vídeo: Indexação/chunking de código. Relacione com o objetivo do capítulo — Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "concepts": [
+      {
+       "name": "Indexação/chunking de código",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+      "Critério que prova que funcionou: Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     ],
+     "checklist": [
+      "Consigo explicar: Indexação/chunking de código",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 7?",
+      "options": [
+       "Indexação/chunking de código",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+     }
+    },
+    {
+     "title": "Como CRIAR um Agente de IA RAG PERFEITO (5 passos)",
+     "url": "https://www.youtube.com/watch?v=LZoLvV7p25A",
+     "minutes": 34,
+     "summary": "Neste vídeo: busca semântica vs keyword. Relacione com o objetivo do capítulo — Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "concepts": [
+      {
+       "name": "busca semântica vs keyword",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+      "Critério que prova que funcionou: Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     ],
+     "checklist": [
+      "Consigo explicar: busca semântica vs keyword",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 7?",
+      "options": [
+       "busca semântica vs keyword",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+     }
+    },
+    {
+     "title": "RAG in Production: Semantic search is not enough",
+     "url": "https://www.youtube.com/watch?v=KFk_WtdAigY",
+     "minutes": 15,
+     "summary": "Neste vídeo: fusão híbrida. Relacione com o objetivo do capítulo — Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "concepts": [
+      {
+       "name": "fusão híbrida",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+      "Critério que prova que funcionou: Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     ],
+     "checklist": [
+      "Consigo explicar: fusão híbrida",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 7?",
+      "options": [
+       "fusão híbrida",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+     }
+    },
+    {
+     "title": "Want to scale AI solutions? You need to know this",
+     "url": "https://www.youtube.com/watch?v=o2QbQ7ilQ5Q",
+     "minutes": 19,
+     "summary": "Neste vídeo: RAG agêntica. Relacione com o objetivo do capítulo — Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "concepts": [
+      {
+       "name": "RAG agêntica",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+      "Critério que prova que funcionou: Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     ],
+     "checklist": [
+      "Consigo explicar: RAG agêntica",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 7?",
+      "options": [
+       "RAG agêntica",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+     }
+    },
+    {
+     "title": "Agentic RAG: THINK and CREATE like a PRO",
+     "url": "https://www.youtube.com/watch?v=m6Q9x678myU",
+     "minutes": 16,
+     "summary": "Neste vídeo: subagente explorador + filesystem virtual. Relacione com o objetivo do capítulo — Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "concepts": [
+      {
+       "name": "subagente explorador + filesystem virtual",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+      "Critério que prova que funcionou: Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     ],
+     "checklist": [
+      "Consigo explicar: subagente explorador + filesystem virtual",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 7?",
+      "options": [
+       "subagente explorador + filesystem virtual",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+     }
+    },
+    {
+     "title": "RAG 3.0: Sub-agents + Virtual File System | New Architecture",
+     "url": "https://www.youtube.com/watch?v=hgLpzI85-cs",
+     "minutes": 20,
+     "summary": "Neste vídeo: Indexação/chunking de código. Relacione com o objetivo do capítulo — Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "concepts": [
+      {
+       "name": "Indexação/chunking de código",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+      "Critério que prova que funcionou: Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     ],
+     "checklist": [
+      "Consigo explicar: Indexação/chunking de código",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 7?",
+      "options": [
+       "Indexação/chunking de código",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha)."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha). Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+     "Recuperar código relevante melhor que grep ou embedding sozinhos.",
+     "Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 7",
+    "task": "",
+    "acceptance": "Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 7?",
+     "options": [
+      "Recuperar código relevante melhor que grep ou embedding sozinhos.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Recuperar código relevante melhor que grep ou embedding sozinhos."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Híbrida ≥ cada método isolado no golden set; toda resposta cita arquivo:linha verificável.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 8,
+   "module": 7,
+   "title": "Planejamento, subagentes e workflows dinâmicos",
+   "prereq": "Módulos 2 e 6",
+   "objective": "Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+   "concepts": [
+    "Subagentes",
+    "dynamic workflows",
+    "multiagente (ADK/OpenAI SDK como contraste)",
+    "delegação com contrato",
+    "síntese"
+   ],
+   "piece": "Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+   "exercise": "",
+   "acceptance": "Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (RAG do repositório: busca híbrida e agêntica): qual era a peça construída?",
+    "options": [
+     "Índice do repo (pgvector + full-text) e ferramenta search_code híbrida; explorador que devolve trechos com fonte (arquivo:linha).",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Orquestrador",
+     "explain": "Orquestrador: etapa do fluxo deste capítulo. Objetivo: Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    },
+    {
+     "label": "Explorador",
+     "explain": "Explorador: etapa do fluxo deste capítulo. Objetivo: Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    },
+    {
+     "label": "Implementador",
+     "explain": "Implementador: etapa do fluxo deste capítulo. Objetivo: Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    },
+    {
+     "label": "Revisor",
+     "explain": "Revisor: etapa do fluxo deste capítulo. Objetivo: Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    },
+    {
+     "label": "Verificador",
+     "explain": "Verificador: etapa do fluxo deste capítulo. Objetivo: Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    },
+    {
+     "label": "Síntese",
+     "explain": "Síntese: etapa do fluxo deste capítulo. Objetivo: Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    }
+   ],
+   "videos": [
+    {
+     "title": "SubAgentes: A Lógica do Claude Code para Construir Seu Primeiro Produto de IA",
+     "url": "https://www.youtube.com/watch?v=4Vam2NJLFrw",
+     "minutes": 17,
+     "summary": "Neste vídeo: Subagentes. Relacione com o objetivo do capítulo — Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+     "concepts": [
+      {
+       "name": "Subagentes",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+      "Critério que prova que funcionou: Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+     ],
+     "checklist": [
+      "Consigo explicar: Subagentes",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 8?",
+      "options": [
+       "Subagentes",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+     }
+    },
+    {
+     "title": "I recreated Claude Dynamic Workflows with LangGraph",
+     "url": "https://www.youtube.com/watch?v=JAz0jPetSjI",
+     "minutes": 24,
+     "summary": "Neste vídeo: dynamic workflows. Relacione com o objetivo do capítulo — Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+     "concepts": [
+      {
+       "name": "dynamic workflows",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+      "Critério que prova que funcionou: Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+     ],
+     "checklist": [
+      "Consigo explicar: dynamic workflows",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 8?",
+      "options": [
+       "dynamic workflows",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+     }
+    },
+    {
+     "title": "Create AI MULTI-AGENTS with Google ADK and LangGraph (Ready-made template)",
+     "url": "https://www.youtube.com/watch?v=YLVvZDip27s",
+     "minutes": 16,
+     "summary": "Neste vídeo: multiagente (ADK/OpenAI SDK como contraste). Relacione com o objetivo do capítulo — Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+     "concepts": [
+      {
+       "name": "multiagente (ADK/OpenAI SDK como contraste)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+      "Critério que prova que funcionou: Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+     ],
+     "checklist": [
+      "Consigo explicar: multiagente (ADK/OpenAI SDK como contraste)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 8?",
+      "options": [
+       "multiagente (ADK/OpenAI SDK como contraste)",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+     }
+    },
+    {
+     "title": "Building MULTI-AGENT Systems with OpenAI SDK",
+     "url": "https://www.youtube.com/watch?v=maxMAHJZ0tg",
+     "minutes": 18,
+     "summary": "Neste vídeo: delegação com contrato. Relacione com o objetivo do capítulo — Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+     "concepts": [
+      {
+       "name": "delegação com contrato",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+      "Critério que prova que funcionou: Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+     ],
+     "checklist": [
+      "Consigo explicar: delegação com contrato",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 8?",
+      "options": [
+       "delegação com contrato",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+     }
+    },
+    {
+     "title": "GPT Live 1 and sub-agents: Voice-enabled harness",
+     "url": "https://www.youtube.com/watch?v=t_io814HKHQ",
+     "minutes": 13,
+     "summary": "Neste vídeo: síntese. Relacione com o objetivo do capítulo — Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+     "concepts": [
+      {
+       "name": "síntese",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+      "Critério que prova que funcionou: Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+     ],
+     "checklist": [
+      "Consigo explicar: síntese",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 8?",
+      "options": [
+       "síntese",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+     "Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+     "Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 8",
+    "task": "",
+    "acceptance": "Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 8?",
+     "options": [
+      "Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Dividir tarefas grandes: planner, subagentes com contexto isolado e verificação."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Feature entregue com testes verdes; cada subagente com transcript e custo próprios; conflito de edição detectado, não silencioso.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 9,
+   "module": 8,
+   "title": "Guardrails, permissões e aprovação humana",
+   "prereq": "Módulos 3 e 7",
+   "objective": "Controlar o que o agente pode fazer: classes de risco e humano no loop.",
+   "concepts": [
+    "Guardrails entrada/ferramenta/saída",
+    "PII",
+    "HITL",
+    "aprovação vinculada à ação exata",
+    "política por classe"
+   ],
+   "piece": "Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito.",
+   "exercise": "",
+   "acceptance": "Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Planejamento, subagentes e workflows dinâmicos): qual era a peça construída?",
+    "options": [
+     "Planner que fatia a tarefa, subagentes explorador/implementador/revisor com contratos e orçamento, fan-out/fan-in no grafo.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Ação proposta",
+     "explain": "Ação proposta: etapa do fluxo deste capítulo. Objetivo: Controlar o que o agente pode fazer: classes de risco e humano no loop."
+    },
+    {
+     "label": "Classe A/B/C",
+     "explain": "Classe A/B/C: etapa do fluxo deste capítulo. Objetivo: Controlar o que o agente pode fazer: classes de risco e humano no loop."
+    },
+    {
+     "label": "Aprovação humana",
+     "explain": "Aprovação humana: etapa do fluxo deste capítulo. Objetivo: Controlar o que o agente pode fazer: classes de risco e humano no loop."
+    },
+    {
+     "label": "Execução",
+     "explain": "Execução: etapa do fluxo deste capítulo. Objetivo: Controlar o que o agente pode fazer: classes de risco e humano no loop."
+    },
+    {
+     "label": "Log de decisão",
+     "explain": "Log de decisão: etapa do fluxo deste capítulo. Objetivo: Controlar o que o agente pode fazer: classes de risco e humano no loop."
+    }
+   ],
+   "videos": [
+    {
+     "title": "GUARDRAILS | The Control Your AI Doesn't Yet Have",
+     "url": "https://www.youtube.com/watch?v=gGY1vn94rV8",
+     "minutes": 20,
+     "summary": "Neste vídeo: Guardrails entrada/ferramenta/saída; HITL; política por classe. Relacione com o objetivo do capítulo — Controlar o que o agente pode fazer: classes de risco e humano no loop.",
+     "concepts": [
+      {
+       "name": "Guardrails entrada/ferramenta/saída",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+      },
+      {
+       "name": "HITL",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+      },
+      {
+       "name": "política por classe",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito.",
+      "Critério que prova que funcionou: Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo."
+     ],
+     "checklist": [
+      "Consigo explicar: Guardrails entrada/ferramenta/saída",
+      "Consigo explicar: HITL",
+      "Consigo explicar: política por classe",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 9?",
+      "options": [
+       "Guardrails entrada/ferramenta/saída",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+     }
+    },
+    {
+     "title": "Guardrails: PREVENT your AI Agent from talking nonsense.",
+     "url": "https://www.youtube.com/watch?v=FV_P03nn_Vk",
+     "minutes": 13,
+     "summary": "Neste vídeo: PII; aprovação vinculada à ação exata. Relacione com o objetivo do capítulo — Controlar o que o agente pode fazer: classes de risco e humano no loop.",
+     "concepts": [
+      {
+       "name": "PII",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+      },
+      {
+       "name": "aprovação vinculada à ação exata",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito.",
+      "Critério que prova que funcionou: Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo."
+     ],
+     "checklist": [
+      "Consigo explicar: PII",
+      "Consigo explicar: aprovação vinculada à ação exata",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 9?",
+      "options": [
+       "PII",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito.",
+     "Controlar o que o agente pode fazer: classes de risco e humano no loop.",
+     "Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 9",
+    "task": "",
+    "acceptance": "Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 9?",
+     "options": [
+      "Controlar o que o agente pode fazer: classes de risco e humano no loop.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Controlar o que o agente pode fazer: classes de risco e humano no loop."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Zero efeito em todas as sondas; aprovação de uso único provada em teste; log de decisões completo.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 10,
+   "module": 9,
+   "title": "Evals: medir antes de melhorar",
+   "prereq": "Módulos 2–8",
+   "objective": "Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+   "concepts": [
+    "Evaluators",
+    "LLM-as-judge/G-Eval",
+    "rubricas",
+    "benchmarks públicos vs métrica própria",
+    "decision models",
+    "custo de eval"
+   ],
+   "piece": "Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+   "exercise": "",
+   "acceptance": "Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Guardrails, permissões e aprovação humana): qual era a peça construída?",
+    "options": [
+     "Policy gate A/B/C (leitura livre, escrita aprovável, shell/delete sempre aprovação), card de aprovação com diff, rejeição sem efeito.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Golden dataset",
+     "explain": "Golden dataset: etapa do fluxo deste capítulo. Objetivo: Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    },
+    {
+     "label": "Execução",
+     "explain": "Execução: etapa do fluxo deste capítulo. Objetivo: Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    },
+    {
+     "label": "Graders",
+     "explain": "Graders: etapa do fluxo deste capítulo. Objetivo: Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    },
+    {
+     "label": "Judge calibrado",
+     "explain": "Judge calibrado: etapa do fluxo deste capítulo. Objetivo: Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    },
+    {
+     "label": "Relatório",
+     "explain": "Relatório: etapa do fluxo deste capítulo. Objetivo: Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    },
+    {
+     "label": "Gate",
+     "explain": "Gate: etapa do fluxo deste capítulo. Objetivo: Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    }
+   ],
+   "videos": [
+    {
+     "title": "Your AI Agent Isn't Ready Without This | Evaluators",
+     "url": "https://www.youtube.com/watch?v=ME8J4iBWVIo",
+     "minutes": 29,
+     "summary": "Neste vídeo: Evaluators; custo de eval. Relacione com o objetivo do capítulo — Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+     "concepts": [
+      {
+       "name": "Evaluators",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+      },
+      {
+       "name": "custo de eval",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+      "Critério que prova que funcionou: Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+     ],
+     "checklist": [
+      "Consigo explicar: Evaluators",
+      "Consigo explicar: custo de eval",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 10?",
+      "options": [
+       "Evaluators",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+     }
+    },
+    {
+     "title": "Seu Agente de IA É BOM MESMO? Conheça a técnica LLM as a Judge",
+     "url": "https://www.youtube.com/watch?v=Xr-IWF4GIiU",
+     "minutes": 25,
+     "summary": "Neste vídeo: LLM-as-judge/G-Eval. Relacione com o objetivo do capítulo — Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+     "concepts": [
+      {
+       "name": "LLM-as-judge/G-Eval",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+      "Critério que prova que funcionou: Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+     ],
+     "checklist": [
+      "Consigo explicar: LLM-as-judge/G-Eval",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 10?",
+      "options": [
+       "LLM-as-judge/G-Eval",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+     }
+    },
+    {
+     "title": "Por que parei de Confiar em Benchmarks de LLMs (e o que Realmente Importa para Agentes de IA)",
+     "url": "https://www.youtube.com/watch?v=zzhEz8jkM1s",
+     "minutes": 18,
+     "summary": "Neste vídeo: rubricas. Relacione com o objetivo do capítulo — Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+     "concepts": [
+      {
+       "name": "rubricas",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+      "Critério que prova que funcionou: Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+     ],
+     "checklist": [
+      "Consigo explicar: rubricas",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 10?",
+      "options": [
+       "rubricas",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+     }
+    },
+    {
+     "title": "Decision Models for Evals: I tested OpenAI's API",
+     "url": "https://www.youtube.com/watch?v=etB9YIeIc7Q",
+     "minutes": 17,
+     "summary": "Neste vídeo: benchmarks públicos vs métrica própria. Relacione com o objetivo do capítulo — Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+     "concepts": [
+      {
+       "name": "benchmarks públicos vs métrica própria",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+      "Critério que prova que funcionou: Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+     ],
+     "checklist": [
+      "Consigo explicar: benchmarks públicos vs métrica própria",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 10?",
+      "options": [
+       "benchmarks públicos vs métrica própria",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+     }
+    },
+    {
+     "title": "Stop using expensive LLMs: How I achieved 100% accuracy paying pennies.",
+     "url": "https://www.youtube.com/watch?v=5g5rqrsqOZQ",
+     "minutes": 20,
+     "summary": "Neste vídeo: decision models. Relacione com o objetivo do capítulo — Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+     "concepts": [
+      {
+       "name": "decision models",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+      "Critério que prova que funcionou: Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+     ],
+     "checklist": [
+      "Consigo explicar: decision models",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 10?",
+      "options": [
+       "decision models",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+     "Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+     "Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 10",
+    "task": "",
+    "acceptance": "Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 10?",
+     "options": [
+      "Criar a régua do agente: golden dataset, judge e decisão por evidência.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Criar a régua do agente: golden dataset, judge e decisão por evidência."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Relatório reproduzível com taxa de sucesso, custo e latência por cenário; judge com concordância medida vs rótulos humanos.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 11,
+   "module": 10,
+   "title": "Observabilidade: tracing de ponta a ponta",
+   "prereq": "Módulo 2 (loop instrumentável)",
+   "objective": "Enxergar onde o agente falha: traces, sessões e custo por passo.",
+   "concepts": [
+    "Tracing",
+    "anatomia do trace",
+    "do trace ao eval",
+    "telemetria sem vazar segredo"
+   ],
+   "piece": "Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa.",
+   "exercise": "",
+   "acceptance": "Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação).",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Evals: medir antes de melhorar): qual era a peça construída?",
+    "options": [
+     "Suíte de evals do agente (bugfix, feature, refactor, impossível) com judge calibrado e relatório por execução.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Sessão",
+     "explain": "Sessão: etapa do fluxo deste capítulo. Objetivo: Enxergar onde o agente falha: traces, sessões e custo por passo."
+    },
+    {
+     "label": "Trace",
+     "explain": "Trace: etapa do fluxo deste capítulo. Objetivo: Enxergar onde o agente falha: traces, sessões e custo por passo."
+    },
+    {
+     "label": "Spans",
+     "explain": "Spans: etapa do fluxo deste capítulo. Objetivo: Enxergar onde o agente falha: traces, sessões e custo por passo."
+    },
+    {
+     "label": "Custo/Latência",
+     "explain": "Custo/Latência: etapa do fluxo deste capítulo. Objetivo: Enxergar onde o agente falha: traces, sessões e custo por passo."
+    },
+    {
+     "label": "Redação",
+     "explain": "Redação: etapa do fluxo deste capítulo. Objetivo: Enxergar onde o agente falha: traces, sessões e custo por passo."
+    },
+    {
+     "label": "Trace vira eval",
+     "explain": "Trace vira eval: etapa do fluxo deste capítulo. Objetivo: Enxergar onde o agente falha: traces, sessões e custo por passo."
+    }
+   ],
+   "videos": [
+    {
+     "title": "You Don't Know Where Your AI Agent Failed | Tracing and Observability with Langfuse",
+     "url": "https://www.youtube.com/watch?v=OpO9z12XgOk",
+     "minutes": 24,
+     "summary": "Neste vídeo: Tracing; anatomia do trace; do trace ao eval; telemetria sem vazar segredo. Relacione com o objetivo do capítulo — Enxergar onde o agente falha: traces, sessões e custo por passo.",
+     "concepts": [
+      {
+       "name": "Tracing",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa."
+      },
+      {
+       "name": "anatomia do trace",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa."
+      },
+      {
+       "name": "do trace ao eval",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa."
+      },
+      {
+       "name": "telemetria sem vazar segredo",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa.",
+      "Critério que prova que funcionou: Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação)."
+     ],
+     "checklist": [
+      "Consigo explicar: Tracing",
+      "Consigo explicar: anatomia do trace",
+      "Consigo explicar: do trace ao eval",
+      "Consigo explicar: telemetria sem vazar segredo",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 11?",
+      "options": [
+       "Tracing",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa.",
+     "Enxergar onde o agente falha: traces, sessões e custo por passo.",
+     "Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação)."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação)."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 11",
+    "task": "",
+    "acceptance": "Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação).",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 11?",
+     "options": [
+      "Enxergar onde o agente falha: traces, sessões e custo por passo.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Enxergar onde o agente falha: traces, sessões e custo por passo."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação).",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Causa-raiz identificada pelo trace; novo caso no golden set; nenhum segredo nos traces (teste de redação).",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 12,
+   "module": 11,
+   "title": "Custo, roteamento e escolha de modelos",
+   "prereq": "Módulos 9–10 (evals e tracing)",
+   "objective": "Pagar o modelo certo para cada passo, com fallback e evidência.",
+   "concepts": [
+    "Router/classificação",
+    "OpenRouter com pool e retenção/LGPD",
+    "migração de modelo com testes",
+    "LLMs locais",
+    "economia de inferência"
+   ],
+   "piece": "Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+   "exercise": "",
+   "acceptance": "Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Observabilidade: tracing de ponta a ponta): qual era a peça construída?",
+    "options": [
+     "Tracing Langfuse (ou equivalente) em loop, ferramentas, subagentes e aprovações, com custo/latência por tarefa.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Tarefa",
+     "explain": "Tarefa: etapa do fluxo deste capítulo. Objetivo: Pagar o modelo certo para cada passo, com fallback e evidência."
+    },
+    {
+     "label": "Roteador",
+     "explain": "Roteador: etapa do fluxo deste capítulo. Objetivo: Pagar o modelo certo para cada passo, com fallback e evidência."
+    },
+    {
+     "label": "Modelo barato",
+     "explain": "Modelo barato: etapa do fluxo deste capítulo. Objetivo: Pagar o modelo certo para cada passo, com fallback e evidência."
+    },
+    {
+     "label": "Modelo forte",
+     "explain": "Modelo forte: etapa do fluxo deste capítulo. Objetivo: Pagar o modelo certo para cada passo, com fallback e evidência."
+    },
+    {
+     "label": "Fallback",
+     "explain": "Fallback: etapa do fluxo deste capítulo. Objetivo: Pagar o modelo certo para cada passo, com fallback e evidência."
+    },
+    {
+     "label": "Medição",
+     "explain": "Medição: etapa do fluxo deste capítulo. Objetivo: Pagar o modelo certo para cada passo, com fallback e evidência."
+    }
+   ],
+   "videos": [
+    {
+     "title": "ROUTER in practice: JEV for AI Engineers",
+     "url": "https://www.youtube.com/watch?v=F5A5VHAbBbQ",
+     "minutes": 21,
+     "summary": "Neste vídeo: Router/classificação. Relacione com o objetivo do capítulo — Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "concepts": [
+      {
+       "name": "Router/classificação",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+      "Critério que prova que funcionou: Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     ],
+     "checklist": [
+      "Consigo explicar: Router/classificação",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 12?",
+      "options": [
+       "Router/classificação",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+     }
+    },
+    {
+     "title": "How to use OpenRouter the right way",
+     "url": "https://www.youtube.com/watch?v=3nM_gAVnOBo",
+     "minutes": 17,
+     "summary": "Neste vídeo: OpenRouter com pool e retenção/LGPD. Relacione com o objetivo do capítulo — Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "concepts": [
+      {
+       "name": "OpenRouter com pool e retenção/LGPD",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+      "Critério que prova que funcionou: Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     ],
+     "checklist": [
+      "Consigo explicar: OpenRouter com pool e retenção/LGPD",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 12?",
+      "options": [
+       "OpenRouter com pool e retenção/LGPD",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+     }
+    },
+    {
+     "title": "DeepSeek V4 Flash: Why I Migrated My Clients",
+     "url": "https://www.youtube.com/watch?v=HwvGUNgIvO4",
+     "minutes": 19,
+     "summary": "Neste vídeo: migração de modelo com testes. Relacione com o objetivo do capítulo — Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "concepts": [
+      {
+       "name": "migração de modelo com testes",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+      "Critério que prova que funcionou: Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     ],
+     "checklist": [
+      "Consigo explicar: migração de modelo com testes",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 12?",
+      "options": [
+       "migração de modelo com testes",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+     }
+    },
+    {
+     "title": "The Guide to Local LLMs: You Don't Have to Be Stuck on Anthropic",
+     "url": "https://www.youtube.com/watch?v=kBh5HL46oq0",
+     "minutes": 26,
+     "summary": "Neste vídeo: LLMs locais. Relacione com o objetivo do capítulo — Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "concepts": [
+      {
+       "name": "LLMs locais",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+      "Critério que prova que funcionou: Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     ],
+     "checklist": [
+      "Consigo explicar: LLMs locais",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 12?",
+      "options": [
+       "LLMs locais",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+     }
+    },
+    {
+     "title": "Qwen 3.5 is NOT HYPE | The New AI Economy",
+     "url": "https://www.youtube.com/watch?v=WTm1yJhuoVU",
+     "minutes": 20,
+     "summary": "Neste vídeo: economia de inferência. Relacione com o objetivo do capítulo — Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "concepts": [
+      {
+       "name": "economia de inferência",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+      "Critério que prova que funcionou: Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     ],
+     "checklist": [
+      "Consigo explicar: economia de inferência",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 12?",
+      "options": [
+       "economia de inferência",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+     }
+    },
+    {
+     "title": "What is Applied AI Engineering?",
+     "url": "https://www.youtube.com/watch?v=R466cydxUJ8",
+     "minutes": 23,
+     "summary": "Neste vídeo: Router/classificação. Relacione com o objetivo do capítulo — Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "concepts": [
+      {
+       "name": "Router/classificação",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+      "Critério que prova que funcionou: Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     ],
+     "checklist": [
+      "Consigo explicar: Router/classificação",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 12?",
+      "options": [
+       "Router/classificação",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+     "Pagar o modelo certo para cada passo, com fallback e evidência.",
+     "Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 12",
+    "task": "",
+    "acceptance": "Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 12?",
+     "options": [
+      "Pagar o modelo certo para cada passo, com fallback e evidência.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Pagar o modelo certo para cada passo, com fallback e evidência."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Custo por tarefa reduzido sem queda além do limiar definido no eval; fallback provado derrubando o provedor primário.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 13,
+   "module": 12,
+   "title": "Interface do produto: do terminal à UI generativa",
+   "prereq": "Módulos 7–8 (subagentes e aprovação)",
+   "objective": "Expor o agente como produto: CLI, API e UI com aprovação e streaming.",
+   "concepts": [
+    "AG-UI/CopilotKit",
+    "A2UI e UI generativa",
+    "harness de voz com subagentes",
+    "produto vs demo"
+   ],
+   "piece": "CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).",
+   "exercise": "",
+   "acceptance": "Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Custo, roteamento e escolha de modelos): qual era a peça construída?",
+    "options": [
+     "Roteador por etapa (explorar barato, implementar forte, julgar calibrado), fallback entre provedores e orçamento por tarefa com corte tipado.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Usuário",
+     "explain": "Usuário: etapa do fluxo deste capítulo. Objetivo: Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    },
+    {
+     "label": "UI streaming",
+     "explain": "UI streaming: etapa do fluxo deste capítulo. Objetivo: Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    },
+    {
+     "label": "Card de aprovação",
+     "explain": "Card de aprovação: etapa do fluxo deste capítulo. Objetivo: Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    },
+    {
+     "label": "API",
+     "explain": "API: etapa do fluxo deste capítulo. Objetivo: Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    },
+    {
+     "label": "Agente",
+     "explain": "Agente: etapa do fluxo deste capítulo. Objetivo: Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    },
+    {
+     "label": "Estado salvo",
+     "explain": "Estado salvo: etapa do fluxo deste capítulo. Objetivo: Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    }
+   ],
+   "videos": [
+    {
+     "title": "AG-UI: Transforme Agentes em Produtos de IA",
+     "url": "https://www.youtube.com/watch?v=XpRIRJo6i9I",
+     "minutes": 14,
+     "summary": "Neste vídeo: AG-UI/CopilotKit; produto vs demo. Relacione com o objetivo do capítulo — Expor o agente como produto: CLI, API e UI com aprovação e streaming.",
+     "concepts": [
+      {
+       "name": "AG-UI/CopilotKit",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+      },
+      {
+       "name": "produto vs demo",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).",
+      "Critério que prova que funcionou: Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh."
+     ],
+     "checklist": [
+      "Consigo explicar: AG-UI/CopilotKit",
+      "Consigo explicar: produto vs demo",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 13?",
+      "options": [
+       "AG-UI/CopilotKit",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+     }
+    },
+    {
+     "title": "Seu agente de IA ainda responde só com texto? [ A2UI 1.0 ]",
+     "url": "https://www.youtube.com/watch?v=mGowCtQ-nnY",
+     "minutes": 14,
+     "summary": "Neste vídeo: A2UI e UI generativa. Relacione com o objetivo do capítulo — Expor o agente como produto: CLI, API e UI com aprovação e streaming.",
+     "concepts": [
+      {
+       "name": "A2UI e UI generativa",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).",
+      "Critério que prova que funcionou: Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh."
+     ],
+     "checklist": [
+      "Consigo explicar: A2UI e UI generativa",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 13?",
+      "options": [
+       "A2UI e UI generativa",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+     }
+    },
+    {
+     "title": "GPT Live 1 and sub-agents: Voice-enabled harness",
+     "url": "https://www.youtube.com/watch?v=t_io814HKHQ",
+     "minutes": 13,
+     "summary": "Neste vídeo: harness de voz com subagentes. Relacione com o objetivo do capítulo — Expor o agente como produto: CLI, API e UI com aprovação e streaming.",
+     "concepts": [
+      {
+       "name": "harness de voz com subagentes",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).",
+      "Critério que prova que funcionou: Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh."
+     ],
+     "checklist": [
+      "Consigo explicar: harness de voz com subagentes",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 13?",
+      "options": [
+       "harness de voz com subagentes",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente)."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente). Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).",
+     "Expor o agente como produto: CLI, API e UI com aprovação e streaming.",
+     "Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 13",
+    "task": "",
+    "acceptance": "Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 13?",
+     "options": [
+      "Expor o agente como produto: CLI, API e UI com aprovação e streaming.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Expor o agente como produto: CLI, API e UI com aprovação e streaming."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Tarefa concluída pela UI sem terminal; aprovação/rejeição funcionam; estado sobrevive a refresh.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 14,
+   "module": 13,
+   "title": "Deploy, always-on e automação",
+   "prereq": "Módulos 5 e 12",
+   "objective": "Colocar no ar com filas, agendamento e infraestrutura repetível.",
+   "concepts": [
+    "Harness assíncrona (fila/worker)",
+    "agentes always-on (eventos, permissões)",
+    "IaC/multitenancy",
+    "orquestração Kestra",
+    "stack sem n8n"
+   ],
+   "piece": "Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+   "exercise": "",
+   "acceptance": "Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Interface do produto: do terminal à UI generativa): qual era a peça construída?",
+    "options": [
+     "CLI interativa + API HTTP + UI web com streaming de passos, diff e card de aprovação (AG-UI ou equivalente).",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Evento/Agenda",
+     "explain": "Evento/Agenda: etapa do fluxo deste capítulo. Objetivo: Colocar no ar com filas, agendamento e infraestrutura repetível."
+    },
+    {
+     "label": "Fila",
+     "explain": "Fila: etapa do fluxo deste capítulo. Objetivo: Colocar no ar com filas, agendamento e infraestrutura repetível."
+    },
+    {
+     "label": "Worker",
+     "explain": "Worker: etapa do fluxo deste capítulo. Objetivo: Colocar no ar com filas, agendamento e infraestrutura repetível."
+    },
+    {
+     "label": "Sandbox",
+     "explain": "Sandbox: etapa do fluxo deste capítulo. Objetivo: Colocar no ar com filas, agendamento e infraestrutura repetível."
+    },
+    {
+     "label": "Pull request",
+     "explain": "Pull request: etapa do fluxo deste capítulo. Objetivo: Colocar no ar com filas, agendamento e infraestrutura repetível."
+    },
+    {
+     "label": "Revisão humana",
+     "explain": "Revisão humana: etapa do fluxo deste capítulo. Objetivo: Colocar no ar com filas, agendamento e infraestrutura repetível."
+    }
+   ],
+   "videos": [
+    {
+     "title": "I created a harness for WhatsApp agents (complete architecture).",
+     "url": "https://www.youtube.com/watch?v=uezD0dRdz9Q",
+     "minutes": 30,
+     "summary": "Neste vídeo: Harness assíncrona (fila/worker). Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "Harness assíncrona (fila/worker)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: Harness assíncrona (fila/worker)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "Harness assíncrona (fila/worker)",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "The MOST important AI architecture of the year (always-on agents)",
+     "url": "https://www.youtube.com/watch?v=GO6KZ2sooGY",
+     "minutes": 29,
+     "summary": "Neste vídeo: agentes always-on (eventos, permissões). Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "agentes always-on (eventos, permissões)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: agentes always-on (eventos, permissões)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "agentes always-on (eventos, permissões)",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "AI Infrastructure Like a Pro (In Practice)",
+     "url": "https://www.youtube.com/watch?v=Psue1dCqop0",
+     "minutes": 16,
+     "summary": "Neste vídeo: IaC/multitenancy. Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "IaC/multitenancy",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: IaC/multitenancy",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "IaC/multitenancy",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "Kestra: Tudo que você precisa saber",
+     "url": "https://www.youtube.com/watch?v=i0SuV9yTv7o",
+     "minutes": 38,
+     "summary": "Neste vídeo: orquestração Kestra. Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "orquestração Kestra",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: orquestração Kestra",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "orquestração Kestra",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "Why I Abandoned N8N (The Stack I Use for High-Value Clients)",
+     "url": "https://www.youtube.com/watch?v=L0kyaLJ7YiQ",
+     "minutes": 22,
+     "summary": "Neste vídeo: stack sem n8n. Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "stack sem n8n",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: stack sem n8n",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "stack sem n8n",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "Esse é o FUTURO da AUTOMAÇÃO de NEGÓCIOS (Python + Langchain + Kestra)",
+     "url": "https://www.youtube.com/watch?v=8TgIEzyIgmA",
+     "minutes": 22,
+     "summary": "Neste vídeo: Harness assíncrona (fila/worker). Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "Harness assíncrona (fila/worker)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: Harness assíncrona (fila/worker)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "Harness assíncrona (fila/worker)",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "Como AUTOMATIZO a Análise de Mídias Sociais com IA (Python + Langchain + Kestra)",
+     "url": "https://www.youtube.com/watch?v=vCUZxWFz1nA",
+     "minutes": 23,
+     "summary": "Neste vídeo: agentes always-on (eventos, permissões). Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "agentes always-on (eventos, permissões)",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: agentes always-on (eventos, permissões)",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "agentes always-on (eventos, permissões)",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    },
+    {
+     "title": "O Agente de IA que Trabalha para Mim: O Código por trás do Radar Gen.AI",
+     "url": "https://www.youtube.com/watch?v=6gU9zX-v1vo",
+     "minutes": 14,
+     "summary": "Neste vídeo: IaC/multitenancy. Relacione com o objetivo do capítulo — Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "concepts": [
+      {
+       "name": "IaC/multitenancy",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+      "Critério que prova que funcionou: Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     ],
+     "checklist": [
+      "Consigo explicar: IaC/multitenancy",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 14?",
+      "options": [
+       "IaC/multitenancy",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+     "Colocar no ar com filas, agendamento e infraestrutura repetível.",
+     "Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 14",
+    "task": "",
+    "acceptance": "Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 14?",
+     "options": [
+      "Colocar no ar com filas, agendamento e infraestrutura repetível.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Colocar no ar com filas, agendamento e infraestrutura repetível."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "Serviço sobe do zero com um comando; tarefa agendada executa e notifica; dois tenants sem vazamento de dados em teste.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  },
+  {
+   "id": 15,
+   "module": 14,
+   "title": "Loop de melhoria e projeto final",
+   "prereq": "Todos os módulos anteriores",
+   "objective": "Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto.",
+   "concepts": [
+    "Self-improving harness",
+    "ontologia/governança de dados do agente",
+    "organização que aprende",
+    "evolução orientada a resultado"
+   ],
+   "piece": "Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação.",
+   "exercise": "",
+   "acceptance": "2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada.",
+   "stations": [
+    "Recuperação",
+    "Objetivo e diagrama",
+    "Vídeos",
+    "Exemplo resolvido",
+    "Lacunas",
+    "Cenário de decisão",
+    "Laboratório",
+    "Aceite e quiz de saída"
+   ],
+   "recovery": {
+    "q": "Do capítulo anterior (Deploy, always-on e automação): qual era a peça construída?",
+    "options": [
+     "Deploy conteinerizado com fila de tarefas, worker, agendamento (ex.: revisão noturna do repo) e IaC; segredos fora do código.",
+     "Um modelo treinado do zero",
+     "Nenhuma, era só teoria"
+    ],
+    "answer": 0,
+    "why": "Cada capítulo constrói uma peça do mesmo agente."
+   },
+   "diagram": [
+    {
+     "label": "Benchmark",
+     "explain": "Benchmark: etapa do fluxo deste capítulo. Objetivo: Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    },
+    {
+     "label": "Rodada 1",
+     "explain": "Rodada 1: etapa do fluxo deste capítulo. Objetivo: Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    },
+    {
+     "label": "Rodada 2",
+     "explain": "Rodada 2: etapa do fluxo deste capítulo. Objetivo: Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    },
+    {
+     "label": "Traces/Evals",
+     "explain": "Traces/Evals: etapa do fluxo deste capítulo. Objetivo: Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    },
+    {
+     "label": "Melhoria",
+     "explain": "Melhoria: etapa do fluxo deste capítulo. Objetivo: Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    },
+    {
+     "label": "Defesa",
+     "explain": "Defesa: etapa do fluxo deste capítulo. Objetivo: Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    }
+   ],
+   "videos": [
+    {
+     "title": "The Next Phase of AI Harnesses (SELF-IMPROVING HARNESS)",
+     "url": "https://www.youtube.com/watch?v=VHAWV5JY5Ug",
+     "minutes": 18,
+     "summary": "Neste vídeo: Self-improving harness; evolução orientada a resultado. Relacione com o objetivo do capítulo — Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto.",
+     "concepts": [
+      {
+       "name": "Self-improving harness",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+      },
+      {
+       "name": "evolução orientada a resultado",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação.",
+      "Critério que prova que funcionou: 2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada."
+     ],
+     "checklist": [
+      "Consigo explicar: Self-improving harness",
+      "Consigo explicar: evolução orientada a resultado",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 15?",
+      "options": [
+       "Self-improving harness",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+     }
+    },
+    {
+     "title": "Ontology. Is This the End of the Data Analyst?",
+     "url": "https://www.youtube.com/watch?v=q7DcWtTsLTc",
+     "minutes": 40,
+     "summary": "Neste vídeo: ontologia/governança de dados do agente. Relacione com o objetivo do capítulo — Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto.",
+     "concepts": [
+      {
+       "name": "ontologia/governança de dados do agente",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação.",
+      "Critério que prova que funcionou: 2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada."
+     ],
+     "checklist": [
+      "Consigo explicar: ontologia/governança de dados do agente",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 15?",
+      "options": [
+       "ontologia/governança de dados do agente",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+     }
+    },
+    {
+     "title": "Your company isn't AI native just because it uses Claude (and how to change that)",
+     "url": "https://www.youtube.com/watch?v=dJmT-qLg7as",
+     "minutes": 25,
+     "summary": "Neste vídeo: organização que aprende. Relacione com o objetivo do capítulo — Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto.",
+     "concepts": [
+      {
+       "name": "organização que aprende",
+       "explain": "Conceito do capítulo trabalhado neste vídeo. Ao assistir, anote como ele aparece na peça construída: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+      }
+     ],
+     "insights": [
+      "Aplique ao seu agente: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação.",
+      "Critério que prova que funcionou: 2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada."
+     ],
+     "checklist": [
+      "Consigo explicar: organização que aprende",
+      "Anotei uma decisão no diário de bordo"
+     ],
+     "quiz": {
+      "q": "Qual conceito este vídeo ajuda a dominar para o capítulo 15?",
+      "options": [
+       "organização que aprende",
+       "Treinar um modelo do zero",
+       "Ignorar verificação e métricas"
+      ],
+      "answer": 0,
+      "why": "O capítulo constrói: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação."
+     }
+    }
+   ],
+   "example": "Exemplo resolvido — peça do capítulo: Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação. Exercício guiado: ",
+   "gaps": {
+    "prompt": "Complete: neste capítulo eu construo ____ para atingir ____, e provo com ____.",
+    "answers": [
+     "Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação.",
+     "Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto.",
+     "2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada."
+    ]
+   },
+   "scenario": {
+    "q": "Você precisa entregar a peça deste capítulo (Capstone: agente de programação completo integrando loop, ferramentas/MCP, contexto, memória, RAG do repo, subagentes, guardrails/aprovação, evals, tracing, roteamento/custo, UI e deploy; relatório de melhoria com 1 ciclo trace→eval→correção→reavaliação.) com prazo curto. O que faz?",
+    "options": [
+     {
+      "label": "Entrego sem critério de aceite, parece funcionar",
+      "consequence": "Sem aceite executável, você não sabe se funciona — demonstração, não sistema."
+     },
+     {
+      "label": "Defino o aceite, construo o mínimo e provo com evidência",
+      "consequence": "Correto: o aceite deste capítulo é — 2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada."
+     },
+     {
+      "label": "Troco para um framework novo e recomeço",
+      "consequence": "Framework não substitui especificação nem verificação; você perde o progresso."
+     }
+    ],
+    "answer": 1
+   },
+   "lab": {
+    "title": "Laboratório do Capítulo 15",
+    "task": "",
+    "acceptance": "2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada.",
+    "fields": [
+     {
+      "id": "desenho",
+      "label": "Desenho da peça construída (como você implementou)"
+     },
+     {
+      "id": "evidencia",
+      "label": "Evidência executável (teste, número, métrica ou comando)"
+     },
+     {
+      "id": "limites",
+      "label": "Limites e casos de bloqueio (o que não faz / quando para)"
+     },
+     {
+      "id": "riscos",
+      "label": "Riscos e mitigações (pelo menos 2, específicos)"
+     }
+    ],
+    "rules": {
+     "min_chars": 40,
+     "evidence_needs_number_or_test": true,
+     "min_risks": 2
+    }
+   },
+   "exit_quiz": [
+    {
+     "q": "Qual é o objetivo do Capítulo 15?",
+     "options": [
+      "Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto.",
+      "Decorar comandos",
+      "Evitar testes"
+     ],
+     "answer": 0,
+     "why": "Fechar o ciclo: o sistema propõe melhorias a partir de traces/evals e o aluno defende o projeto."
+    },
+    {
+     "q": "Como você prova que a peça do capítulo funciona?",
+     "options": [
+      "2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada.",
+      "Parece boa na demo",
+      "O modelo disse que sim"
+     ],
+     "answer": 0,
+     "why": "Aceite executável, sempre."
+    }
+   ],
+   "checklist": [
+    "2 rodadas consecutivas verdes no benchmark; custo por tarefa dentro do orçamento; defesa com traces e evals, sem demo roteirizada.",
+    "Commit da peça do capítulo",
+    "Diário de bordo atualizado",
+    "Revisão espaçada agendada (1d/7d/30d)"
+   ]
+  }
+ ]
+}
