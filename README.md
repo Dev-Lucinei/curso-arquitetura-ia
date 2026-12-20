@@ -36,3 +36,7 @@ dados, modelo de progresso e como adicionar capítulo: `docs/ARQUITETURA.md`.
 - `METODOLOGIA.md` — metodologia didática e padrão da etapa de vídeo
 - `capitulo-01/` — Capítulo 1 em texto, com laboratório e corretor
 - `curadoria-*.md`, `catalogo.json`, `classificacao.md` — análise e curadoria
+- `espaco/` — clone fiel do espaço interativo (fonte completo; ver `espaco/README.md`)
+- `INVENTARIO.md` — inventário de publicação: arquivos, endpoints, schema, o que ficou fora e busca de segredos
+
+Sem variáveis de ambiente obrigatórias; `.env.example` documenta o único nome opcional.
