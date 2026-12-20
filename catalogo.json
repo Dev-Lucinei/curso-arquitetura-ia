@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "q7DcWtTsLTc",
+  "title": "Ontology. Is This the End of the Data Analyst?",
+  "duration_min": 40,
+  "url": "https://www.youtube.com/watch?v=q7DcWtTsLTc",
+  "chapters": [
+   "O fim dos analistas de dados como conhecemos?",
+   "Ontologia e epistemologia na Engenharia de IA",
+   "NVIDIA Auto Ontology e a representação dos dados",
+   "Cinco arquiteturas para conectar agentes aos dados",
+   "Governança, confiabilidade e o novo papel do analista"
+  ],
+  "desc_head": "––– Trilha mencionada no vídeo ––– Construindo um Loop de Melhoria para Sistemas de IA Aprenda a construir indicadores confiáveis, avaliar o retorno de uma solução de IA e investigar oportunidades de melhoria com um agente analista. https://rhawk.pro/trilhas/loop-de-melhoria-para-sistemas-de-ia  ––– Recursos & Educação ––– Comunidade Top Hawks | fundamentos, prática e orientação para construir com IA https://rhawk.pro/torne-se-membro  ––– Serviços ––– https://www.rhawk.pro/empresas https://kontrix.ai/  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Referência do vídeo ––– NVIDIA Auto",
+  "transcript_words": 0
+ },
+ {
+  "id": "E3TApYXmAa4",
+  "title": "The ONLY AI framework that matters",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=E3TApYXmAa4",
+  "chapters": [
+   "Problema, pessoa e tarefa: o framework",
+   "As armadilhas da recompensa e da automação",
+   "Sistemas de IA para resolver problemas de negócio",
+   "Workflow e eficiência no desenvolvimento de software",
+   "Como transformar habilidades em renda"
+  ],
+  "desc_head": "––– Trilhas mencionadas no vídeo ––– Planeje sua solução de IA — gratuita Defina sua primeira entrega, desenhe o fluxo e prepare como avaliá-la. Inclui o guia Plano de Entrega. Acesso gratuito com conta rhawk.pro. https://rhawk.pro/trilhas/planeje-sua-primeira-solucao-de-ia  Desenvolvimento Profissional com IA — para membros Organize demandas, conduza agentes de código e avalie entregas com planejamento, testes e revisão humana. https://rhawk.pro/trilhas/desenvolvimento-profissional-com-ia  ––– Recursos & Educação ––– Comunidade Top Hawks — fundamentos, prática e orientação para construir com ",
+  "transcript_words": 0
+ },
+ {
+  "id": "GO6KZ2sooGY",
+  "title": "The MOST important AI architecture of the year (always-on agents)",
+  "duration_min": 29,
+  "url": "https://www.youtube.com/watch?v=GO6KZ2sooGY",
+  "chapters": [
+   "A arquitetura dos agentes always-on  ",
+   "Eventos, agendamentos e proatividade  ",
+   "Memória, sessões e engenharia de contexto  ",
+   "Permissões, notificações e divisão de responsabilidades  ",
+   "O repertório para construir sistemas de IA"
+  ],
+  "desc_head": "––– Trilha mencionada no vídeo –––   Harness Assíncrona para WhatsApp   Construa e coloque à prova um sistema de IA com filas, workers, memória e processamento assíncrono.   https://rhawk.pro/trilhas/harness-assincrona-para-whatsapp  ––– Recursos & Educação –––   Comunidade Top Hawks — fundamentos, prática e orientação para construir com IA   https://rhawk.pro/torne-se-membro  ––– Serviços –––   https://www.rhawk.pro/  ––– Mais conteúdo –––   https://www.rhawk.pro/dominio  ––– Referência do vídeo –––   Building always-on agents | artigo da Anthropic   https://claude.com/resources/articles/buil",
+  "transcript_words": 0
+ },
+ {
+  "id": "mGowCtQ-nnY",
+  "title": "Seu agente de IA ainda responde só com texto? [ A2UI 1.0 ]",
+  "duration_min": 14,
+  "url": "https://www.youtube.com/watch?v=mGowCtQ-nnY",
+  "chapters": [
+   "A2UI 1.0: o que é e por que importa",
+   "As três abordagens de UI generativa",
+   "Rhawk Pro: uma implementação sem A2UI",
+   "Como funciona: do agente à interface",
+   "Vale a pena adotar o A2UI?"
+  ],
+  "desc_head": "––– Trilha mencionada no vídeo –––   Harness Assíncrona para WhatsApp    Aprenda a pensar a arquitetura, desenvolver, testar e colocar um sistema de IA em produção:    https://rhawk.pro/trilhas/harness-assincrona-para-whatsapp  ––– Recursos & Educação –––   Comunidade Top Hawks — fundamentos, prática e orientação para construir com IA   https://rhawk.pro/torne-se-membro  ––– Serviços –––   https://www.rhawk.pro/  ––– Mais conteúdo –––   https://www.rhawk.pro/dominio  ––– Referências do vídeo –––   A2UI — apresentação e espectro de UI generativa   https://a2ui.org    ––– Mercado de IA –––   Aná",
+  "transcript_words": 12001
+ },
+ {
+  "id": "8Lw2TNYmsBE",
+  "title": "The NEW AI Market",
+  "duration_min": 24,
+  "url": "https://www.youtube.com/watch?v=8Lw2TNYmsBE",
+  "chapters": [
+   "O novo mercado de IA",
+   "Para onde os investimentos estão indo",
+   "Da produtividade individual à entrega em escala",
+   "Cuidados antes de assumir um projeto",
+   "O profissional de IA e a construção de sistemas"
+  ],
+  "desc_head": "––– Trilha mencionada no vídeo ––– Harness Assíncrona para WhatsApp Construa e coloque à prova um sistema de IA para um canal de uso contínuo. https://rhawk.pro/trilhas/harness-assincrona-para-whatsapp  ––– Recursos & Educação ––– Comunidade Top Hawks — fundamentos, prática e orientação para construir com IA https://rhawk.pro/torne-se-membro  ––– Serviços ––– https://www.rhawk.pro/  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Os modelos melhora",
+  "transcript_words": 0
+ },
+ {
+  "id": "R466cydxUJ8",
+  "title": "What is Applied AI Engineering?",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=R466cydxUJ8",
+  "chapters": [
+   "Engenharia de IA aplicada e o mercado de trabalho",
+   "A vaga da OpenAI e o papel dos diplomas",
+   "Escolher o problema e construir a solução",
+   "Avaliação, produção e uso real",
+   "Resultados e evolução na carreira"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade) https://rhawk.pro/torne-se-membro  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/trilhas  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– O que faz um engenheiro de IA aplicada? E quais capacidades as empresas procuram quando contratam esse profissional?  Neste vídeo, analiso vagas reais, incluindo uma da OpenAI em São Paulo, e identifico cinco capacidades recorrentes. Elas vão da escol",
+  "transcript_words": 0
+ },
+ {
+  "id": "VHAWV5JY5Ug",
+  "title": "The Next Phase of AI Harnesses (SELF-IMPROVING HARNESS)",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=VHAWV5JY5Ug",
+  "chapters": [
+   "A próxima fase dos harnesses de IA",
+   "Self-improving harness: a corrida já começou",
+   "Depois do deploy: tijolo não revida",
+   "Meu framework: evolução orientada ao resultado do negócio",
+   "Como testar melhorias e decidir o que adotar"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade) https://rhawk.pro/torne-se-membro  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/trilhas  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Sua solução de IA já está no ar. Como descobrir o que melhorar para ela entregar mais resultado ao negócio?  Neste vídeo, explico o conceito de self-improving harness e como a indústria está usando agentes para investigar execuções e propor melhorias ",
+  "transcript_words": 0
+ },
+ {
+  "id": "Psue1dCqop0",
+  "title": "AI Infrastructure Like a Pro (In Practice)",
+  "duration_min": 16,
+  "url": "https://www.youtube.com/watch?v=Psue1dCqop0",
+  "chapters": [
+   "Um código para vários clientes",
+   "Dependência da nuvem e o primeiro deploy",
+   "Multitenancy: quando separar os ambientes?",
+   "Dois clientes na prática: deploy, teste e atualização",
+   "Como a infraestrutura como código torna o deploy repetível"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade) https://rhawk.pro/torne-se-membro  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/trilhas  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Você colocou seu primeiro agente de IA no ar. Quando chega o segundo cliente, como você reaproveita o mesmo código sem misturar os dados nem deixar o pico de uso de um afetar o outro?  Neste vídeo, mostro como uso infraestrutura como código (IaC) para",
+  "transcript_words": 0
+ },
+ {
+  "id": "m-SqTgZDiAc",
+  "title": "Postgres is ALL your AI needs",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=m-SqTgZDiAc",
+  "chapters": [
+   "Postgres first para sua arquitetura de IA",
+   "Construtor, improvisador e complicador",
+   "JSONB e modelagem: flexibilidade com consistência",
+   "RAG com pgvector: busca semântica e híbrida",
+   "Grafos, ontologias e Apache AGE",
+   "Filas no Postgres: implementação própria e PGMQ",
+   "Escalabilidade: os casos de OpenAI e RudderStack",
+   "Conhecimento antes de mais ferramentas"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade) https://rhawk.pro/torne-se-membro  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/trilhas  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Postgres é tudo que sua IA precisa. Neste vídeo, explico por que meu ponto de partida para a camada de dados dos sistemas de IA se tornou Postgres first.  Passamos por documentos com JSONB, busca vetorial e híbrida para RAG com pgvector, grafos com Ap",
+  "transcript_words": 0
+ },
+ {
+  "id": "etB9YIeIc7Q",
+  "title": "Decision Models for Evals: I tested OpenAI's API",
+  "duration_min": 17,
+  "url": "https://www.youtube.com/watch?v=etB9YIeIc7Q",
+  "chapters": [
+   "Decision Models para Evals: a hipótese",
+   "O experimento: um Eval real com GEval",
+   "Adaptando para a Decisions API",
+   "Resultados: calibração, velocidade e custo",
+   "Justificativa e decisão de engenharia"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade) https://rhawk.pro/torne-se-membro?utm_source=youtube&utm_medium=organic_video&utm_campaign=decision-models-evals&utm_content=descricao-comunidade  ––– Serviços ––– https://www.rhawk.pro/?utm_source=youtube&utm_medium=organic_video&utm_campaign=decision-models-evals&utm_content=descricao-servicos  ––– Mais conteúdo ––– O Domínio — conteúdo de Engenharia de IA: https://www.rhawk.pro/dominio?utm_source=youtube&utm_medium=organic_video&utm_campaign=decision-models-evals&utm_content=descricao-dominio  ––– Mercado de IA ––– Análise",
+  "transcript_words": 0
+ },
+ {
+  "id": "j3Hg_GrUhRA",
+  "title": "If AI writes code, what is YOUR job?",
+  "duration_min": 43,
+  "url": "https://www.youtube.com/watch?v=j3Hg_GrUhRA",
+  "chapters": [
+   "Se a IA escreve código, qual é o seu trabalho?  ",
+   "Negócios são sistemas: onde atuamos  ",
+   "Concepção e construção: você dá a direção  ",
+   "Da intenção à especificação: onde os sistemas falham  ",
+   "Como vencemos: resultado e aprendizado na prática"
+  ],
+  "desc_head": "––– Recursos & Educação –––   Comunidade (Engenharia de IA de verdade)   https://rhawk.pro/torne-se-membro  ––– Serviços –––   https://www.rhawk.pro/  ––– Mais conteúdo –––   https://www.rhawk.pro/dominio  ––– Mercado de IA –––   Análises do mercado de IA para quem constrói, decide e lidera:   https://www.youtube.com/@rhawk-mercado  ––– Descrição –––   Se a IA escreve código, qual é o seu trabalho? A IA ampliou nossa capacidade. Agora é hora de assumir essa força e dar direção a ela. Nesta aula dos membros da Rhawk.pro, agora aberta no canal, mostro onde atuamos e como vencemos.   A ideia cent",
+  "transcript_words": 34053
+ },
+ {
+  "id": "t_io814HKHQ",
+  "title": "GPT Live 1 and sub-agents: Voice-enabled harness",
+  "duration_min": 13,
+  "url": "https://www.youtube.com/watch?v=t_io814HKHQ",
+  "chapters": [
+   "Demonstração: GPT Live 1 e a harness do Hawk  ",
+   "Arquiteturas de áudio e comparação com Gemini  ",
+   "Backend próprio e múltiplos subagentes  ",
+   "Aplicações comerciais e decisões de produto  ",
+   "Da POC à produção: custo, métricas e resultado"
+  ],
+  "desc_head": "––– Recursos & Educação –––   Comunidade (Engenharia de IA de verdade)   https://rhawk.pro/torne-se-membro  ––– Serviços –––   https://www.rhawk.pro/  ––– Mais conteúdo –––   https://www.rhawk.pro/dominio  ––– Mercado de IA –––   Análises do mercado de IA para quem constrói, decide e lidera:   https://www.youtube.com/@rhawk-mercado  ––– Descrição –––   Uma voz, vários agentes. Neste vídeo, mostro uma POC com GPT Live 1 conectado à harness da Rhawk.pro: uma interface de voz que conversa comigo e delega ao Hawk quando precisa consultar os conteúdos da plataforma.  A base já existia. O agente con",
+  "transcript_words": 0
+ },
+ {
+  "id": "F5A5VHAbBbQ",
+  "title": "ROUTER in practice: JEV for AI Engineers",
+  "duration_min": 21,
+  "url": "https://www.youtube.com/watch?v=F5A5VHAbBbQ",
+  "chapters": [
+   "JEV, hype e engenharia de IA",
+   "Classificação e o padrão router",
+   "JEV e LLM no mesmo grafo: comparação prática",
+   "Velocidade, custo e o que vale otimizar",
+   "Confiança, fallback e aplicações",
+   "Construa habilidades, não dependência de modelos"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA) https://www.rhawk.pro/comunidade  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– JEV é hype? Existe utilidade, mas o padrão que permite aproveitar esse modelo já estava aqui: o router. Neste vídeo, mostro como o roteamento funciona e comparo JEV com uma LLM no mesmo grafo usando LangGraph.  Um router classifica uma entrada e encaminha a execu",
+  "transcript_words": 0
+ },
+ {
+  "id": "KFk_WtdAigY",
+  "title": "RAG in Production: Semantic search is not enough",
+  "duration_min": 15,
+  "url": "https://www.youtube.com/watch?v=KFk_WtdAigY",
+  "chapters": [
+   "Busca semântica não é suficiente",
+   "RAG é um problema de busca",
+   "Chunks, embeddings e similaridade",
+   "Busca semântica em funcionamento",
+   "Palavras-chave e o limite da busca semântica",
+   "Fusion, busca híbrida e avaliação"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA) https://www.rhawk.pro/comunidade  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Busca semântica não é suficiente para construir uma RAG confiável em produção. Neste vídeo, eu mostro por quê e como a busca híbrida combina embeddings com busca textual para recuperar um contexto melhor.  Muitas implementações de Retrieval-Augmented Generation t",
+  "transcript_words": 0
+ },
+ {
+  "id": "65oPW7pf0VE",
+  "title": "Prompt Caching: What It Is and How to Use It Correctly",
+  "duration_min": 12,
+  "url": "https://www.youtube.com/watch?v=65oPW7pf0VE",
+  "chapters": [
+   "O que é prompt caching e por que importa",
+   "Diferenças entre OpenAI, Anthropic e OpenRouter",
+   "O mínimo de tokens muda entre modelos",
+   "Como estruturar o prefixo para gerar cache hit",
+   "Cinco condições e como medir o resultado"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade https://www.rhawk.pro/comunidade  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Prompt caching é uma das otimizações mais importantes para agentes e aplicações de IA que reutilizam instruções, ferramentas, documentos e histórico.  Em vez de processar o mesmo começo a cada chamada, o provedor pode guardar parte desse processamento e reutilizá-lo nas próximas re",
+  "transcript_words": 0
+ },
+ {
+  "id": "wA3fhonKEyw",
+  "title": "How to be a GOOD AI Engineer",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=wA3fhonKEyw",
+  "chapters": [
+   "O que faz um bom engenheiro de IA",
+   "Por que bons currículos não garantem contratação",
+   "Visão horizontal e responsabilidade vertical",
+   "Aprenda, construa, publique e melhore",
+   "Gerar código não é entregar um sistema"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade https://www.rhawk.pro/comunidade  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Uma empresa abriu uma vaga para engenheiro de IA e recebeu muitas aplicações, inclusive de pessoas com pós-graduação.  Vários candidatos entregaram o teste feito com IA, mas sem acabamento. Durante as entrevistas, nenhum deles conseguiu demonstrar conhecimento vertical do problema.",
+  "transcript_words": 0
+ },
+ {
+  "id": "3nM_gAVnOBo",
+  "title": "How to use OpenRouter the right way",
+  "duration_min": 17,
+  "url": "https://www.youtube.com/watch?v=3nM_gAVnOBo",
+  "chapters": [
+   "Como usar o OpenRouter profissionalmente",
+   "Roteamento, fallback e o risco da configuração padrão",
+   "Como avaliar e escolher providers",
+   "Retenção de dados, LGPD e contratos",
+   "Como montar um pool de providers",
+   "Como controlar o roteamento pelo payload"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Mais conteúdo ––– https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição ––– Usar o OpenRouter parece simples: você escolhe um modelo, chama a API e deixa a plataforma encontrar um provider disponível.  Em produção, essa facilidade também pode se transformar em um problema.  O mesmo modelo pode ser fornecido por empresas diferentes, com preços, quantizaçõe",
+  "transcript_words": 0
+ },
+ {
+  "id": "HwvGUNgIvO4",
+  "title": "DeepSeek V4 Flash: Why I Migrated My Clients",
+  "duration_min": 19,
+  "url": "https://www.youtube.com/watch?v=HwvGUNgIvO4",
+  "chapters": [
+   "DeepSeek V4 Flash em produção  ",
+   "Como escolher modelos para produção  ",
+   "A hipótese e os 1.000 testes  ",
+   "Qualidade, reasoning e latência  ",
+   "Custo, cache e escala  ",
+   "`high`, `xhigh` e `max`  ",
+   "Como migrar modelos com segurança"
+  ],
+  "desc_head": "––– Recursos & Educação –––   Comunidade (Engenharia de IA)   https://www.rhawk.pro/comunidade  ––– Serviços –––   https://www.rhawk.pro/empresas  ––– Mais conteúdo –––   https://www.rhawk.pro/dominio  ––– Mercado de IA ––– Análises do mercado de IA para quem constrói, decide e lidera: https://www.youtube.com/@rhawk-mercado  ––– Descrição –––   Depois de processar bilhões de tokens com o DeepSeek V4 Flash em sistemas reais, uma atualização do modelo levantou uma pergunta: valia a pena substituir a configuração que já estava funcionando em produção?  Para responder, eu não confiei apenas em ben",
+  "transcript_words": 0
+ },
+ {
+  "id": "9OW809st5Oc",
+  "title": "Como Liderar Projetos de IA Generativa em 2026",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=9OW809st5Oc",
+  "chapters": [
+   "Liderar projetos de IA é diferente  ",
+   "Pilar 1: qualificar cliente e projeto  ",
+   "Conhecimento técnico, negócio e confiança  ",
+   "Pilar 2: educar o time, o cliente e o mercado  ",
+   "Pilar 3: decidir e desbloquear pessoas"
+  ],
+  "desc_head": "––– Recursos & Educação –––   Comunidade (Engenharia de IA de verdade) https://www.rhawk.pro/comunidade  ––– Serviços –––   https://www.rhawk.pro/empresas  ––– Descrição –––   Liderar projetos de IA é diferente de liderar projetos tradicionais. Neste vídeo, eu mostro os três pilares que uso para conduzir projetos de IA de verdade: qualificar, educar e decidir.  A ideia central é simples: IA vive cercada de hype, promessa exagerada e disputa por atenção. Se você quer liderar projetos nesse mercado, precisa saber navegar entre negócio e tecnologia, conversar com stakeholders, qualificar expectat",
+  "transcript_words": 15869
+ },
+ {
+  "id": "ij9a55_rib4",
+  "title": "Loop Engineering is not Vibe Coding: it's Agent with verification.",
+  "duration_min": 16,
+  "url": "https://www.youtube.com/watch?v=ij9a55_rib4",
+  "chapters": [
+   "Loop Engineering não é vibe coding  ",
+   "Harness, vibe coding e Dynamic Workflows  ",
+   "De prompt e contexto para loop engineering  ",
+   "Abrindo a caixa do loop  ",
+   "Planner, prompts dinâmicos e rubricas  ",
+   "Subagente, verifier e critério de saída  ",
+   "O grafo como novo nível de abstração"
+  ],
+  "desc_head": "––– Recursos & Educação –––   Comunidade (Engenharia de IA de verdade) https://www.rhawk.pro/comunidade  ––– Serviços –––   https://www.rhawk.pro/empresas  ––– Descrição –––   Loop Engineering virou o novo termo do momento entre pessoas construindo agentes com Claude Code, Codex e outras ferramentas de IA. Mas Loop Engineering não é simplesmente vibe coding, nem é deixar um agente rodando solto até “resolver”.  Neste vídeo, eu abro a caixa do loop e mostro o que realmente importa: como construir uma estrutura onde agentes recebem prompts gerados dinamicamente, executam tarefas específicas, pas",
+  "transcript_words": 13749
+ },
+ {
+  "id": "JAz0jPetSjI",
+  "title": "I recreated Claude Dynamic Workflows with LangGraph",
+  "duration_min": 24,
+  "url": "https://www.youtube.com/watch?v=JAz0jPetSjI",
+  "chapters": [
+   "Claude Dynamic Workflows",
+   "Workflows, agentes, subagentes e contexto",
+   "Os padrões por trás dos Dynamic Workflows",
+   "Recriando Dynamic Workflows com LangGraph",
+   "Demo, comparação com Claude Code e próximos passos"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade) https://www.rhawk.pro/comunidade –––Serviços––– https://www.rhawk.pro/empresas  ––– Descrição ––– O Claude Code lançou uma nova feature chamada Dynamic Workflows. Neste vídeo, eu mostro por que isso é importante, como esse padrão funciona e como eu recriei o núcleo dos Claude Dynamic Workflows usando LangGraph.  A ideia central é simples: em vez de depender de um único agente tentando resolver tudo dentro de um contexto gigante, você cria uma harness capaz de planejar, dividir o trabalho em subagentes, verificar resultados, g",
+  "transcript_words": 21499
+ },
+ {
+  "id": "dJmT-qLg7as",
+  "title": "Your company isn't AI native just because it uses Claude (and how to change that)",
+  "duration_min": 25,
+  "url": "https://www.youtube.com/watch?v=dJmT-qLg7as",
+  "chapters": [
+   "Introdução",
+   "Nova tecnologia, velha forma de operar",
+   "Por que usar IA para fazer mais rápido não basta",
+   "A demanda por inteligência e alavancagem",
+   "Da hierarquia à inteligência ( A organização que aprende )",
+   "World model, dados e contexto",
+   "Forward Deployed Engineering e prova de mercado",
+   "O novo profissional de IA aplicada",
+   "Framework prático para construir inteligência operacional",
+   "Manifesto"
+  ],
+  "desc_head": "Segue a legenda pronta para colar:  ––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade): https://www.rhawk.pro/comunidade  ––– Serviços ––– https://www.rhawk.pro/empresas  ––– Descrição ––– Usar Claude, ChatGPT, Cursor, Codex, n8n, agentes ou automações não torna uma empresa AI-native.  A vantagem não está em fazer a mesma coisa mais rápido. A vantagem está em transformar contexto em inteligência acionável, e inteligência em resultado.  Neste vídeo, eu mostro por que a IA está criando uma nova forma de organizar o trabalho e por que isso muda tanto as empresas quanto o profiss",
+  "transcript_words": 22837
+ },
+ {
+  "id": "OpO9z12XgOk",
+  "title": "You Don't Know Where Your AI Agent Failed | Tracing and Observability with Langfuse",
+  "duration_min": 24,
+  "url": "https://www.youtube.com/watch?v=OpO9z12XgOk",
+  "chapters": [
+   "O agente vai falhar",
+   "Produção é o começo da vida real",
+   "O erro como ferramenta de melhoria (observabilidade)",
+   "Tracing: o raio-x do agente",
+   "Sessions e anatomia de um trace",
+   "Do trace ao eval"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade   –––Serviços––– https://www.rhawk.pro/empresas  ––– Descrição ––– Se você já colocou um agente de IA em produção, ele já falhou.  O problema não é falhar na primeira versão. O problema é não saber onde falhou, empurrar o erro para debaixo do tapete e continuar mexendo em prompt, modelo ou ferramenta no achismo.  Neste vídeo eu mostro como tracing e observabilidade ajudam a abrir a caixa-preta de um agente de IA em produção.  Você vai entender por que a resposta final não conta a história int",
+  "transcript_words": 21242
+ },
+ {
+  "id": "ME8J4iBWVIo",
+  "title": "Your AI Agent Isn't Ready Without This | Evaluators",
+  "duration_min": 29,
+  "url": "https://www.youtube.com/watch?v=ME8J4iBWVIo",
+  "chapters": [
+   "Introdução  ",
+   "Colocar um agente no ar não basta  ",
+   "O erro de confiar apenas em benchmarks públicos  ",
+   "Por que sua solução de IA vai falhar  ",
+   "Como medir qualidade em sistemas com LLM  ",
+   "LLM as a Judge  ",
+   "G-Eval e Chain of Thought  ",
+   "Demonstração prática de um evaluator  ",
+   "Critérios, evaluation steps e rubricas  ",
+   "Golden dataset e respostas esperadas  ",
+   "Rodando o evaluator na prática  ",
+   "Score, threshold e reason  ",
+   "Métrica própria vs benchmark público  "
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade   –––Serviços––– https://www.rhawk.pro/empresas  ––– Descrição ––– Não basta criar um agente de IA. Ele precisa funcionar. Neste vídeo, eu mostro como usar evaluators para transformar falhas em método, medir qualidade e evoluir agentes de IA até que eles se tornem confiáveis em produção.  Você vai entender por que colocar um agente no ar não é o último passo, por que benchmarks públicos não dizem se a sua solução funciona e como criar métricas próprias para avaliar respostas, comparar modelos",
+  "transcript_words": 24500
+ },
+ {
+  "id": "gGY1vn94rV8",
+  "title": "GUARDRAILS | The Control Your AI Doesn't Yet Have",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=gGY1vn94rV8",
+  "chapters": [
+   "Introdução: por que sua IA precisa de guardrails",
+   "Onde os guardrails entram na arquitetura de agentes",
+   "Os diferentes níveis: entrada, ferramenta, saída e HITL",
+   "Implementando guardrails com LangChain na prática",
+   "Guardrail para bloquear entrada maliciosa",
+   "Guardrail para mascarar PII",
+   "Guardrail com Humano no Loop",
+   "Guardrail para bloqueio de saída"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  https://rhawk.pro/biblioteca/conteudo/guia-llms-locais –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– Guardrails não são um detalhe opcional em uma solução de IA. Eles são a camada de controle que separa uma demo frágil de um sistema realmente pronto para produção.  Neste vídeo, eu mostro na prática como pensar guardrails em agentes de IA usando LangChain. Você vai entender por que “guardrail” não é uma peça única, mas um conjunto de camadas com responsabilidades diferente",
+  "transcript_words": 17717
+ },
+ {
+  "id": "uezD0dRdz9Q",
+  "title": "I created a harness for WhatsApp agents (complete architecture).",
+  "duration_min": 30,
+  "url": "https://www.youtube.com/watch?v=uezD0dRdz9Q",
+  "chapters": [
+   "Introdução",
+   "Demonstração da Harness para Whatsapp",
+   "O que é Harness e Harness Engineering",
+   "Da API à Harness",
+   "Arquitetura e separação de responsabilidades",
+   "Arquitetura da harness para WhatsApp (Fila, Workerers e Contexto)",
+   "Arquitetura da harness para WhatsApp ( Langchain, LangGraph, Deep Agents) e produção"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  https://rhawk.pro/biblioteca/conteudo/guia-llms-locais –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– Você deveria criar Harness. Ela é o produto. Neste vídeo, eu mostro o que é uma harness para agentes de IA, como ela funciona na prática e por que ela é a peça que transforma um modelo em um sistema realmente utilizável em produção.  Você vai entender como construir a arquitetura por trás de um agente de WhatsApp com fila de processamento, observabilidade, memória, telemet",
+  "transcript_words": 27947
+ },
+ {
+  "id": "kBh5HL46oq0",
+  "title": "The Guide to Local LLMs: You Don't Have to Be Stuck on Anthropic",
+  "duration_min": 26,
+  "url": "https://www.youtube.com/watch?v=kBh5HL46oq0",
+  "chapters": [
+   "Introdução",
+   "Tamanho de modelos e nomenclaturas",
+   "Gemma, Qwen e GLM: como esse mercado se organiza",
+   "O que são effective parameters",
+   "Dense vs MoE sem confusão",
+   "Como ler nomes de modelos",
+   "Benchmarks: separando hype de realidade",
+   "Tool calling e aplicações com agentes",
+   "Dinheiro para treinamento e inferência de modelos",
+   "Quantização sem misticismo",
+   "llama.cpp ou vLLM?",
+   "TurboQuant vale atenção?",
+   "Qual hardware você realmente precisa",
+   "O erro de jogar o jogo da Anthropic"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  https://rhawk.pro/biblioteca/conteudo/guia-llms-locais –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– LLMs locais finalmente cruzaram o limiar de qualidade para uso profissional. Neste vídeo, eu mostro como pensar sobre modelos locais de forma prática: famílias de modelos, arquitetura, benchmarks, quantização, hardware e serving.  Você vai entender como ler nomes como Gemma 4, Qwen3.5 e GLM, o que significa Dense vs MoE, o que são active parameters, quando vale usar GGUF, ",
+  "transcript_words": 22472
+ },
+ {
+  "id": "DJE0LL0CuUQ",
+  "title": "Is Spec-Driven Development the Way Forward?",
+  "duration_min": 9,
+  "url": "https://www.youtube.com/watch?v=DJE0LL0CuUQ",
+  "chapters": [
+   "Vibe Coding não é mágica",
+   "O que é Spec Driven Development (SDD)",
+   "O fluxo de trabalho ideal com LLMs",
+   "Ferramentas: Linear, Kiro e Spec Kit",
+   "Exemplo real: Especificação de sistema e Requisitos Funcionais",
+   "Os níveis de especificação: Negócio, Produto e Arquitetura",
+   "Transformando problemas gigantes em alterações atômicas",
+   "Exemplo prático de Dashboard com Vibe Coding",
+   "O maior vilão de quem está começando agora",
+   "Técnica ainda é importante. A escolha é sua"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– Muitas pessoas acreditam que o Vibe Coding é uma espécie de caixa mágica: basta pedir e a solução aparece pronta. No entanto, se você deseja construir sistemas reais e colocar soluções em produção, precisa entender que a Inteligência Artificial não é mágica, é trabalho. E esse trabalho começa com uma intenção clara.  Neste vídeo, Ronnald hawk explica como aplicar o Spec Driven Development (SDD) para elevar o nível do seu desen",
+  "transcript_words": 7897
+ },
+ {
+  "id": "CmAKg5DrHhM",
+  "title": "3 Lies About AI Systems | Avoid or Fail",
+  "duration_min": 19,
+  "url": "https://www.youtube.com/watch?v=CmAKg5DrHhM",
+  "chapters": [
+   "Introdução ",
+   "O impacto do marketing na desinformação de IA",
+   "O estágio de consciência do cliente",
+   "Mentira 1: O mito do agente de IA isolado",
+   "Mentira 2: Frameworks fantasiados de Sistemas Operacionais",
+   "Mentira 3: A confusão sobre infraestrutura de IA",
+   "Sistemas vs. Plataformas: Onde está o dinheiro",
+   "A importância da engenharia para pivotar com segurança",
+   "Conclusão: O sucesso exige constância e fundamentos"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– Neste vídeo, eu revelo os três erros conceituais mais comuns que impedem indivíduos e empresas de terem sucesso com inteligência artificial e automação. Com base na minha experiência implementando soluções reais no mercado, eu mostro como a desinformação gerada pelo marketing digital pode levar a escolhas técnicas e de negócios erradas.  Muitas pessoas estão presas em ciclos de hype, pulando de ferramenta em ferramenta sem ent",
+  "transcript_words": 17072
+ },
+ {
+  "id": "WTm1yJhuoVU",
+  "title": "Qwen 3.5 is NOT HYPE | The New AI Economy",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=WTm1yJhuoVU",
+  "chapters": [
+   "Introdução",
+   "Qwen e a nova economia de IA",
+   "O fim dos modelos gigantes? O que a NVIDIA defende",
+   "O que é Quantização e por que você precisa dela",
+   "Prompt Caching e KV Caching ",
+   "Comparação de Custos: API vs. RunPod vs. On-premise",
+   "Quando vale a pena comprar sua própria GPU?",
+   "Conclusão: O futuro é das empresas que dominam a técnica"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– Será que ainda vale a pena pagar por APIs de IA ou chegou a hora de hospedar seu próprio modelo? No vídeo de hoje, eu mostro como o Qwen 3.5 está mudando as regras do jogo e por que tecnologia e negócios agora são a mesma coisa.  Eu rodei benchmarks comparando o desempenho do Qwen com o Claude 4.5 Haiku e apresento as contas. Se você é um líder, empreendedor ou desenvolvedor que deseja colocar soluções de IA em produção e lucr",
+  "transcript_words": 16849
+ },
+ {
+  "id": "hgLpzI85-cs",
+  "title": "RAG 3.0: Sub-agents + Virtual File System | New Architecture",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=hgLpzI85-cs",
+  "chapters": [
+   "Introdução",
+   "Explorando a implementação e o file system",
+   "RAG 1.0 vs RAG 2.0 vs RAG 3.0",
+   "Explorando busca com subagentes + Virtual file System",
+   "Quando usar cada geração de RAG"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– Neste vídeo você vai entender a evolução completa do RAG e aprender a técnica mais avançada da área usando Virtual File System com subagentes — a mesma arquitetura utilizada pelo Claude Code e pelo Codex. Você vai ver na prática como criar um sistema de arquivos virtual com backend em banco de dados, como um agente principal delega pesquisas para um subagente usando comandos de filesystem.   Você também vai entender as diferen",
+  "transcript_words": 18038
+ },
+ {
+  "id": "1OEkjwmEOi8",
+  "title": "Anthropic and the FUTURE of MEMORY in Agents (How I implement it)",
+  "duration_min": 17,
+  "url": "https://www.youtube.com/watch?v=1OEkjwmEOi8",
+  "chapters": [
+   "Introdução",
+   "Memória: thread e Cross thread",
+   "Memória Cross Thread na prática",
+   "Como a memória é armazenada",
+   "Engenharia reversa da memória da Anthropic",
+   "Customizando a memória do seu agente"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade (Engenharia de IA de verdade)  https://www.rhawk.pro/comunidade  –––Serviços–––  https://www.rhawk.pro/empresas  ––– Descrição ––– A Anthropic lançou uma nova feature de memória persistente para o Claude, e neste vídeo você vai entender como funciona a memória cross-thread, por que ela é essencial para produtos de IA e como implementar em uma solução real em produção.   Você vai ver na prática como salvar e recuperar memórias de usuário usando PostgreSQL, as duas principais arquiteturas para agentes com memória persistente, como busca semântica com embedd",
+  "transcript_words": 14464
+ },
+ {
+  "id": "i0SuV9yTv7o",
+  "title": "Kestra: Tudo que você precisa saber",
+  "duration_min": 38,
+  "url": "https://www.youtube.com/watch?v=i0SuV9yTv7o",
+  "chapters": [
+   "Introdução e apresentação do Will",
+   "O que é Kestra e como funciona (YAML, tarefas, plugins)",
+   "Agentes de IA no Kestra (provedores, prompts, ferramentas)",
+   "MCP servers e recuperadores de conteúdo",
+   "Gerenciamento de segredos",
+   "Statefulness: memória entre agentes com key-value store",
+   "Saída estruturada (JSON schema para respostas previsíveis)",
+   "Estrutura geral do kestra para IA",
+   "Como começar com Kestra (Local com Docker, AWS, Railway)"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade   Comunidade  https://www.rhawk.pro/empresas –––Kestra––– https://www.youtube.com/@kestra-io  ––– Descrição ––– Quer construir soluções com IA Generativa e automação de negócios e não sabe por onde começar? Este guia completo sobre Kestra é para você. Junte-se a nós em uma conversa com Will, especialista da Kestra, e descubra como esta poderosa plataforma de orquestração de código aberto pode ser a sua ferramenta principal para criar automações e fluxos de trabalho inteligentes.   Aprenda na prática como integrar scripts ",
+  "transcript_words": 0
+ },
+ {
+  "id": "dlzIcIFzgAI",
+  "title": "Codar é Barato, Pensar é Caro ( A nova Hierarquia )",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=dlzIcIFzgAI",
+  "chapters": [
+   "Introdução",
+   "O índice que mede a incerteza no mundo",
+   "Risco não é perigo: o erro de percepção",
+   "O ciclo do medo (e quem lucra com ele)",
+   "Integridade conceitual: o conceito que muda tudo",
+   "O que é sistema de verdade",
+   "Engenheiros vs Vibe Coders: o futuro dos times",
+   "Gandalf: destruir pra reconstruir"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Serviços––– Comunidade  https://www.rhawk.pro/empresas  ––– Descrição ––– O mundo nunca esteve tão incerto. O World Uncertainty Index (WUI) bateu o recorde histórico em 2026. Mas incerteza não é perigo. E agir com medo é a pior resposta possível. Nesse vídeo eu mostro como o conceito de integridade conceitual, de um livro de 1975, é a chave pra construir sistemas de verdade na era dos agentes de IA — e como o medo te prende num ciclo que só beneficia quem lucra com ele.  Resumo completo do Mítico Homem Mês aplicado a ",
+  "transcript_words": 15830
+ },
+ {
+  "id": "P5IUdBTgyt4",
+  "title": "What do profitable AI engineers do differently?",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=P5IUdBTgyt4",
+  "chapters": [
+   "Intro",
+   "Por que a maioria falha",
+   "Vilão 1: A \"nova forma\" (Síndrome do objeto brilhante)",
+   "Vilão 2: Preso nos fundamentos eternamente",
+   "Vilão 3: Focar demais em IA e esquecer o sistema",
+   "Vilão 4: Atualizado demais, produtivo de menos",
+   "Vilão 5: Fé cega no roadmap",
+   "O que fazer: Mão na massa + Networking",
+   "Como a comunidade resolve isso"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Serviços––– Comunidade  https://www.rhawk.pro/empresas  ––– Descrição ––– A maioria dos engenheiros de IA falha. Não por falta de talento — por seguir o caminho errado.  Depois de ajudar dezenas de empresas a contratar engenheiros de IA (e pessoas a se tornarem engenheiros de IA), eu identifiquei 5 padrões que destroem quem tá tentando crescer nessa área. Nesse vídeo eu mostro cada um deles — e o que fazer diferente.  Nesse vídeo eu falo sobre os 5 vilões que eu identifiquei trabalhando com engenharia de IA no último ",
+  "transcript_words": 18704
+ },
+ {
+  "id": "5g5rqrsqOZQ",
+  "title": "Stop using expensive LLMs: How I achieved 100% accuracy paying pennies.",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=5g5rqrsqOZQ",
+  "chapters": [
+   "Intro",
+   "Entendendo os testes e os riscos",
+   "Custos de um SaaS normal e um SaaS de IA",
+   "Introdução aos Datasets do Evaluator",
+   "Experimentos com os modelos"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Serviços––– Comunidade  https://www.rhawk.pro/empresas    ––– Descrição –––  Claro, aqui está uma descrição otimizada para SEO, focada no seu público-alvo e nos principais temas do vídeo. Está construindo um SaaS com IA Generativa e preocupado com os custos de API que explodem à medida que você escala? Neste vídeo, vamos desmistificar a ideia de que você precisa usar os modelos de IA mais caros para ter os melhores resultados. Descubra um método prático de otimização usando \"evaluators\" para testar e comparar diferent",
+  "transcript_words": 16730
+ },
+ {
+  "id": "cCJtjjKyZ7M",
+  "title": "Your Vibe Coding, Your Rules",
+  "duration_min": 19,
+  "url": "https://www.youtube.com/watch?v=cCJtjjKyZ7M",
+  "chapters": [
+   "Intro",
+   "Vibe coding é um fato. O que as empresas precisam agora?",
+   "Além do claude code (demonstração do deepagents)"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade   ––– Descrição –––  Quer construir soluções com IA Generativa, mas se preocupa com o vendor lock-in de ferramentas como Claude, a falta de controle sobre seus dados e o compliance da sua empresa? Este vídeo é para você. Aprenda o passo a passo para criar seu próprio \"harness\" de desenvolvimento, um assistente de IA totalmente customizável que opera sob as suas regras e permite a geração de código com autonomia total. Descubra como ter a liberdade para escolher qualquer modelo de IA (LLM), integrar o sistema com sua docum",
+  "transcript_words": 16879
+ },
+ {
+  "id": "2AGkhMnh4ZU",
+  "title": "The Architecture Guide for AI Agents in 2026 (Which one to choose?)",
+  "duration_min": 22,
+  "url": "https://www.youtube.com/watch?v=2AGkhMnh4ZU",
+  "chapters": [
+   "Intro",
+   "O básico sobre workflows e runtime",
+   "A evolução das soluções com LLM  ",
+   "Frameworks ",
+   "Runtime ",
+   "Harness "
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Consultoria ––– Redefinindo automação de operações: https://simplework.ai  ––– Descrição ––– Está confuso sobre qual ferramenta escolher para construir sua solução com IA generativa? Este guia definitivo de arquitetura para agentes de IA acaba com a confusão, explicando a diferença crucial entre Runtime, Framework e Harness. Descubra onde ferramentas populares como LangGraph, LangChain, CrewAI, AutoGen e Claude SDK se encaixam e qual é a ideal para o seu projeto.   Seja você um desenvolvedor, empresário ou iniciante q",
+  "transcript_words": 18341
+ },
+ {
+  "id": "-IEaWZQhRYo",
+  "title": "How to Build an AI Business on Your Own",
+  "duration_min": 27,
+  "url": "https://www.youtube.com/watch?v=-IEaWZQhRYo",
+  "chapters": [],
+  "desc_head": "",
+  "transcript_words": 0
+ },
+ {
+  "id": "fVdXQR4ctTo",
+  "title": "The Secret of Claude Code is not the Model (Agent Harness)",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=fVdXQR4ctTo",
+  "chapters": [
+   "Intro",
+   "Vendo os logs do Claude Code e entendendo o experimento",
+   "Entendendo a importância das ferramentas com modelos da nova geração",
+   "Explorando os resultados",
+   "Entendendo os traces",
+   "Entendendo o gasto de tokens e o uso de contexto",
+   "Agent Harness"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Consultoria ––– Redefinindo automação de operações: https://simplework.ai  ––– Descrição –––  Você já se perguntou qual o verdadeiro segredo por trás da eficácia do Claude Code? Descubra que não é apenas sobre o modelo de IA, como o Claude Opus, mas sim sobre uma arquitetura inteligente chamada Agent Harness.   Neste vídeo, fazemos uma engenharia reversa do Claude Code para revelar como ele realmente funciona por dentro, focando em gerenciamento de contexto e no uso avançado de ferramentas – as técnicas que o separam ",
+  "transcript_words": 19432
+ },
+ {
+  "id": "gm4JJUyBNRM",
+  "title": "How to EXCEL in AI in 2026 (Build)",
+  "duration_min": 27,
+  "url": "https://www.youtube.com/watch?v=gm4JJUyBNRM",
+  "chapters": [
+   "Intro",
+   "Definindo o cenário em 2026",
+   "A estratégia para tempos de incerteza",
+   "Pilar 1",
+   "Pilar 2",
+   "Pilar 3",
+   "Pilar 4",
+   "Pilar 5"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Consultoria ––– Redefinindo automação de operações: https://simplework.ai  ––– Descrição –––  Quer se destacar em Inteligência Artificial em 2026 e construir soluções reais com IA Generativa? Este guia completo é o seu mapa para navegar no novo paradigma da tecnologia, ideal para desenvolvedores, empresários e profissionais iniciantes que desejam não apenas aprender sobre IA, mas dominar a arte de colocar projetos em produção. Descubra uma estratégia pragmática para trabalhar com LLMs e agentes de IA, onde a \"experime",
+  "transcript_words": 22741
+ },
+ {
+  "id": "iNOgebx83Ns",
+  "title": "A Bolha da IA Estourou? Para onde o Dinheiro VAI em 2026 (Dados Reais)",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=iNOgebx83Ns",
+  "chapters": [
+   "Introdução",
+   "Análise Econômica X Análise do mercado de software",
+   "O Brasil no mercado de LLM e IA",
+   "Os números da OpenAI e mercado enterprise de LLMs",
+   "Analisando o resultado de 1 trilhão de tokens com a openrouter"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai Playlist Negócios: https://www.youtube.com/playlist?list=PLk6saMUFiINl-TQpZjq6isCdhw8eZ7c9P  ––– Descrição –––   A bolha da Inteligência Artificial estourou ou estamos apenas começando? Neste vídeo, mergulhamos em dados reais de relatórios da OpenAI e OpenRouter para separar o hype da realidade e mostrar para onde o dinheiro e o foco em IA generativa irão até 2026.   Se você é desenvolvedor, empresário ou um profissional querendo aprender a c",
+  "transcript_words": 16213
+ },
+ {
+  "id": "FV_P03nn_Vk",
+  "title": "Guardrails: PREVENT your AI Agent from talking nonsense.",
+  "duration_min": 13,
+  "url": "https://www.youtube.com/watch?v=FV_P03nn_Vk",
+  "chapters": [
+   "Introdução",
+   "Entendendo a estrutura do Guardrail com Langchain",
+   "Modelo de Guardrail e categorias",
+   "Parâmetros do GuardRail"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Quer construir aplicações com IA Generativa mas se preocupa com a segurança e o comportamento do seu agente? Neste tutorial completo, você vai aprender o passo a passo para implementar guardrails no seu agente de IA de forma rápida e gratuita, utilizando o poder do LangChain 1.0 e o modelo de moderação da OpenAI.   Descubra como usar o conceito de \"middleware\" para filtrar entradas de usuários, validar as respostas do seu L",
+  "transcript_words": 11044
+ },
+ {
+  "id": "p2ssjLLi3mM",
+  "title": "The Framework for Finding Your Niche in AI",
+  "duration_min": 25,
+  "url": "https://www.youtube.com/watch?v=p2ssjLLi3mM",
+  "chapters": [
+   "Intro",
+   "Minha história empreendendo em IA",
+   "Nicho, IA vertical e alternativas",
+   "Usando o Framework para encontrar seu CAMINHO em IA",
+   "Passo 1 - Quem é você e o que você quer? ",
+   "Passo 2 -  Inventário do seu repertório",
+   "Passo 3 - Qual problema resolver?",
+   "Passo 4 - Conectando ideias aos meios",
+   "Passo 5 - Vantagem injusta, riscos e fit",
+   "Passo 6 - Analisando resultado",
+   "Passo 7 - O SEU Caminho"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  Framework CAMINHO https://www.rhawk.pro/caminho –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Sente-se paralisado com a pressão de \"encontrar o nicho de IA perfeito\" para começar a empreender? Neste vídeo, vamos quebrar esse mito e apresentar um framework prático para transformar confusão em ação.   Descubra como parar de procurar pela ideia de ouro e começar a construir soluções com Inteligência Artificial generativa no mundo real, aprendendo a usar seu próprio repert",
+  "transcript_words": 20179
+ },
+ {
+  "id": "m6Q9x678myU",
+  "title": "Agentic RAG: THINK and CREATE like a PRO",
+  "duration_min": 16,
+  "url": "https://www.youtube.com/watch?v=m6Q9x678myU",
+  "chapters": [
+   "Introdução",
+   "Agentic RAG",
+   "A solução do Cursor ( Busca semântica)",
+   "A solução do Langchain (Evitando chuncking)",
+   "Entendendo no detalhe - Código da Agentic RAG",
+   "Fazendo dinheiro com IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Junte-se aos Criadores Comunidade  https://www.rhawk.pro/comunidade (reabertura em 17 de novembro de 2025) –––Consultoria ––– Precisa de ajuda para criar a solução? A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Quer construir soluções de IA Generativa, mas está confuso com as melhores práticas de RAG (Retrieval-Augmented Generation)?   Neste guia completo, desvendamos por que gigantes como Cursor e LangChain adotam estratégias opostas para busca semântica e explicamos a evolução para o poderoso \"Agentic RAG\".   Ideal para desenvolved",
+  "transcript_words": 0
+ },
+ {
+  "id": "L0kyaLJ7YiQ",
+  "title": "Why I Abandoned N8N (The Stack I Use for High-Value Clients)",
+  "duration_min": 22,
+  "url": "https://www.youtube.com/watch?v=L0kyaLJ7YiQ",
+  "chapters": [
+   "Introdução ",
+   "IA é trabalho ",
+   "Dinheiro é feito na camada de aplicação ",
+   "Tipos de oportunidades para produtos de IA ",
+   "O problema do n8n ",
+   "Minha Stack de IA(Langgraph e Kestra) "
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade (reabertura em 17 de novembro de 2025) –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Quer construir soluções robustas com IA generativa e sair das limitações das ferramentas low-code?   Neste vídeo, mergulhamos no universo do desenvolvimento de aplicações de IA, mostrando por que a 'facilidade' de plataformas como o n8n pode se tornar uma prisão que impede o seu crescimento.   Descubra uma stack de tecnologia completa e profissional, ideal para iniciantes, desenvolvedor",
+  "transcript_words": 18279
+ },
+ {
+  "id": "BLgkYCNLSCs",
+  "title": "LangChain 1.0: Start Fast, Customize Without Limits",
+  "duration_min": 15,
+  "url": "https://www.youtube.com/watch?v=BLgkYCNLSCs",
+  "chapters": [
+   "Introdução",
+   "Rodada de investimentos no langchain ",
+   "Entendendo a antiga forma de create agentes com Langgraph",
+   "O novo jeito de criar agentes com Langchain 1.0",
+   "E agora, quando usar Langgraph?"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade (reabertura em novembro de 2025) –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Descubra tudo sobre o LangChain 1.0 e LangGraph 1.0 e veja como a maneira de construir agentes de IA mudou para sempre.   Este tutorial completo é perfeito para iniciantes, desenvolvedores e empreendedores que desejam criar soluções com IA generativa, mostrando o passo a passo de como é fácil começar com a nova função create_agent e, ao mesmo tempo, como obter personalização ilimitada com o p",
+  "transcript_words": 12512
+ },
+ {
+  "id": "XpRIRJo6i9I",
+  "title": "AG-UI: Transforme Agentes em Produtos de IA",
+  "duration_min": 14,
+  "url": "https://www.youtube.com/watch?v=XpRIRJo6i9I",
+  "chapters": [
+   "Introdução",
+   "Entendendo o protocolo AG-UI e o problema que ele resolve   ",
+   "Langgraph + AG-UI + Copilotkit + Next.js ",
+   "Pense em sistemas de IA e não em modelos de IA ",
+   "Crie Sistemas e Produtos de IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade(reabertura das vagas em 17/11/25) Receba informações:https://www.rhawk.pro/comunidade –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Seus agentes de IA estão presos em interfaces de chatbot limitadas, desperdiçando o verdadeiro potencial da IA Generativa? Neste tutorial prático, vamos quebrar essas barreiras com o protocolo AG-UI, uma abordagem para transformar agentes em produtos de IA com interfaces de usuário (UI) dinâmicas e interativas.   Aprenda como padronizar a comunicação entre seu backend (agen",
+  "transcript_words": 12288
+ },
+ {
+  "id": "4Vam2NJLFrw",
+  "title": "SubAgentes: A Lógica do Claude Code para Construir Seu Primeiro Produto de IA",
+  "duration_min": 17,
+  "url": "https://www.youtube.com/watch?v=4Vam2NJLFrw",
+  "chapters": [
+   "Introdução ",
+   "Apresentando a solução com SubAgentes",
+   "Novidades do Claude 4.5, Claude Agent SDK e Claude code",
+   "Conhecendo o deepagents",
+   "Langchain como base de muitas soluções"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade (reabertura em novembro de 2025) –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Seus agentes de IA falham em tarefas complexas, gastando muitos tokens e entregando resultados fracos? Descubra a arquitetura de SubAgentes, a mesma engenharia poderosa por trás de soluções como o Claude Code, e aprenda a construir soluções de IA Generativa que realmente funcionam.   Neste tutorial prático, vamos além dos chatbots básicos para mostrar como orquestrar múltiplos agentes, gerenc",
+  "transcript_words": 0
+ },
+ {
+  "id": "qJeDPgTEfp0",
+  "title": "Engenharia de IA: O Manual para Parar de Brincar",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=qJeDPgTEfp0",
+  "chapters": [
+   "Introdução",
+   "O problema do iniciante em IA",
+   "Conhecendo a Engenharia de IA ",
+   "Pense em sistemas de IA e não em modelos de IA ",
+   "Troque achismo por métrica ",
+   "Abandone mágica, adote método "
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade https://rhawk.pro/dominio/engenharia-ia –––Consultoria –––  A melhor consultoria em IA do Brasil: https://rhawk.pro/empresas  ––– Descrição ––– Quer construir soluções reais e lucrativas com IA Generativa e parar de brincar com \"hacks\" que não levam a lugar nenhum? Este vídeo é o seu manual definitivo sobre Engenharia de IA, a disciplina essencial que separa hobbies caros de negócios de sucesso.   Descubra por que o verdadeiro caminho para fazer dinheiro com IA não está apenas em vender, mas em construir produtos de IA ro",
+  "transcript_words": 19157
+ },
+ {
+  "id": "4yCPWc8VQQ8",
+  "title": "A diferença entre a IA de 10K e a IA de 1 milhão",
+  "duration_min": 15,
+  "url": "https://www.youtube.com/watch?v=4yCPWc8VQQ8",
+  "chapters": [
+   "Introdução",
+   "A primeira onda de soluções de IA é isolada",
+   "A segunda onda de solução de IA é integrada",
+   "Agentes de IA e ferramentas de negócio",
+   "Long Running tasks para resolver tarefas administrativas",
+   "Agente de Voz em tempo real é um novo mercado",
+   "A grande separação"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Descubra a diferença crucial entre uma IA de R$ 10 mil para a de R$ 1 milhão e aprenda como construir soluções com inteligência artificial generativa que realmente geram valor.   Se você é desenvolvedor, empresário ou profissional buscando se destacar, este vídeo é o seu guia definitivo para sair do ciclo de chatbots isolados que falham em resolver problemas reais.   Vamos explorar na prática como a integração de agentes de ",
+  "transcript_words": 12606
+ },
+ {
+  "id": "o2QbQ7ilQ5Q",
+  "title": "Want to scale AI solutions? You need to know this",
+  "duration_min": 19,
+  "url": "https://www.youtube.com/watch?v=o2QbQ7ilQ5Q",
+  "chapters": [
+   "Introdução",
+   "Aumento de contexto em aplicações de IA",
+   "Usando Grep para busca de informação",
+   "Busca semântica",
+   "RAG híbrida é o melhor dos dois mundos"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Você já ouviu que a RAG morreu? Se você quer construir e escalar soluções com Inteligência Artificial Generativa, precisa ignorar esse mito.   Neste guia completo para iniciantes, desmistificamos a RAG (Retrieval-Augmented Generation) e mostro por que ela está mais viva do que nunca, evoluindo para a RAG Híbrida. Aprenda de forma prática os conceitos essenciais para alimentar seu LLM com a informação correta, combinando a pr",
+  "transcript_words": 14929
+ },
+ {
+  "id": "KqPUG2wfLDg",
+  "title": "Crie Agentes de IA (Sem ser Refém de Frameworks)",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=KqPUG2wfLDg",
+  "chapters": [
+   "Introdução",
+   "Agentes de IA, Workflows e frameworks",
+   "Explorando o agente sem framework",
+   "Quando usar frameworks"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade –––Consultoria –––  A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– Quer criar seus próprios agentes de IA e construir soluções com IA Generativa, mas se sente refém da constante busca por um novo framework?   Neste tutorial completo, desmistificamos o processo e mostramos o passo a passo para você construir um agente de IA funcional do zero, utilizando apenas a API da OpenAI.   Você aprenderá os conceitos essenciais por trás de um agente ReAct, incluindo o uso de LLMs, ferramentas (tools) e",
+  "transcript_words": 15908
+ },
+ {
+  "id": "pycGSwv7oN4",
+  "title": "IA Vertical: Como Fazer Parte dos 5% que Lucram com a Tecnologia.",
+  "duration_min": 17,
+  "url": "https://www.youtube.com/watch?v=pycGSwv7oN4",
+  "chapters": [
+   "Introdução",
+   "O mercado de IA até aqui",
+   "Sinais dos novos tempos no mercado de IA",
+   "O papel do Marketing no mercado Brasileiro de IA",
+   "O futuro da criação de produtos com IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade A melhor consultoria em IA do Brasil: https://simplework.ai  ––– Descrição ––– A era do hype da Inteligência Artificial está chegando ao fim, e isso é uma excelente notícia para você que quer construir soluções e lucrar de verdade.   Descubra por que as LLMs sozinhas não são a resposta e como o mercado está saindo do \"pico de expectativas\" para uma fase de construção profissional.   Neste vídeo, mergulhamos no conceito de IA Vertical, a estratégia que separa os 5% que realmente lucram com a tecnologia. Se você é um desenv",
+  "transcript_words": 13833
+ },
+ {
+  "id": "gkwRtWdqZOM",
+  "title": "Como fazer dinheiro com IA se você tem mais de 30 anos",
+  "duration_min": 17,
+  "url": "https://www.youtube.com/watch?v=gkwRtWdqZOM",
+  "chapters": [
+   "Introdução",
+   "O problema da concorrência",
+   "LLMs desafiam as estruturas tradicionais",
+   "Sua Solução"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Comunidade  https://www.rhawk.pro/comunidade  ––– Descrição ––– Quer fazer dinheiro com IA de forma sustentável, especialmente se você tem mais de 30 anos e está cansado de promessas vazias?   Este vídeo é o seu guia prático, seja você desenvolvedor, empresário ou profissional buscando aprender mais sobre IA. Descubra como abandonar as \"fórmulas mágicas\" e, em vez disso, alavancar sua experiência de vida e de mercado para construir soluções reais com IA generativa.   Vamos quebrar a barreira entre negócios e tecnologia, mostrando o caminho para você entender o essen",
+  "transcript_words": 15132
+ },
+ {
+  "id": "3T-0zaHdxok",
+  "title": "Agno is good. Ignore it (For now)",
+  "duration_min": 27,
+  "url": "https://www.youtube.com/watch?v=3T-0zaHdxok",
+  "chapters": [
+   "Introdução ",
+   "A promessa do Agno",
+   "Agno é mais um entre muitos frameworks",
+   "Qual framework usar?",
+   "O mito da complexidade no langgraph",
+   "Primeiro os fundamentos, depois frameworks"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Abertura 11/08): https://www.rhawk.pro/comunidade   ––– Descrição ––– Quer construir soluções com IA Generativa mas não sabe qual framework de IA escolher?   Neste vídeo, faço uma análise completa do framework Agno, comparando sua prometida simplicidade com a robustez de alternativas como LangChain e LangGraph.   Se você é um desenvolvedor, empreendedor ou iniciante em Inteligência Artificial, vai descobrir por que a busca pela \"facilidade\" pode ser uma armadilha e como o controle e a ",
+  "transcript_words": 23226
+ },
+ {
+  "id": "6gU9zX-v1vo",
+  "title": "O Agente de IA que Trabalha para Mim: O Código por trás do Radar Gen.AI",
+  "duration_min": 14,
+  "url": "https://www.youtube.com/watch?v=6gU9zX-v1vo",
+  "chapters": [
+   "Introdução",
+   "O excesso de informação sobre IA está te atrasando",
+   "Entendendo a solução",
+   "Deep Research com Langgraph",
+   "Criando o Script do podcast com Langchain",
+   "Gerando o áudio com LLM",
+   "A grande separação -  A vantagem Injusta  "
+  ],
+  "desc_head": "––– Recursos & Educação ––– Radar Gen.AI : https://www.rhawk.pro/radargenai Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade  ––– Descrição –––  Quer parar de se afogar na avalanche de informações sobre IA e começar a construir soluções lucrativas de verdade?   Neste vídeo, eu abro o capô do meu sistema pessoal, o Radar Gen.AI, e mostro o código e a arquitetura por trás de um agente de IA que trabalha para mim, automatizando todo o processo de pesquisa e criação de conteúdo.   Vamos mergulhar na orquestração de ponta a ponta, desde a pesquisa inteligente (Deep Research) co",
+  "transcript_words": 11960
+ },
+ {
+  "id": "0tnjqwBiWik",
+  "title": "Domine Seus Dados, Domine seu Agente de IA (RAG)",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=0tnjqwBiWik",
+  "chapters": [
+   "Introdução ",
+   "Afinal, qual a importância da RAG?",
+   "Prestando atenção na indexação",
+   "Apresentando o framework e solução",
+   "Desenvolvendo a VectorStore no Postgres Local",
+   "Fazendo deploy da solução: Supabase + Kestra",
+   "O caminho para o sucesso em soluções de IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade   ––– Descrição ––– Quer construir soluções com IA Generativa que vão além de simples chatbots e realmente resolvem problemas do mundo real?   Neste tutorial completo sobre RAG (Retrieval-Augmented Generation), você vai aprender o segredo para dominar seus Agentes de IA: dominar seus dados.   Acompanhe o passo a passo de um processo profissional, desde a ingestão e indexação de dados (usando Python e LangChain) na sua máquina lo",
+  "transcript_words": 0
+ },
+ {
+  "id": "zzhEz8jkM1s",
+  "title": "Por que parei de Confiar em Benchmarks de LLMs (e o que Realmente Importa para Agentes de IA)",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=zzhEz8jkM1s",
+  "chapters": [
+   "Introdução ",
+   "O agente que gera código (codeact) e avalia (llm como juiz)",
+   "O que são os benchmarks das LLMs e quais são seus problemas",
+   "O lado bom dos Benchmarks de LLMs modernas (claude 4, Grok 4 e Kimi-k2)",
+   "Executando o Agente gerador de código com Langgraph",
+   "A importância na geração de código em Agentes de IA",
+   "O uso de ferramentas por LLMs é o futuro."
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade   ––– Descrição ––– Você ainda confia cegamente em benchmarks de LLMs para escolher o melhor modelo? Neste vídeo, vou além dos números e revelamos a tendência que realmente importa para o futuro da IA Generativa: a habilidade dos modelos em usar ferramentas e gerar código para resolver problemas complexos.   Veja na prática Agentes de IA que geram código para resolver problemas, através de um exemplo real onde comparamos Claude ",
+  "transcript_words": 15880
+ },
+ {
+  "id": "aMJUnOeOs2k",
+  "title": "Engenharia de Contexto: A Chave para Construir Agentes de IA que Realmente Funcionam (com exemplos)",
+  "duration_min": 19,
+  "url": "https://www.youtube.com/watch?v=aMJUnOeOs2k",
+  "chapters": [
+   "Introdução ",
+   "O que é Engenharia de Contexto?",
+   "A fraqueza das LLMs",
+   "Engenharia de Contexto e RAG",
+   "Engenharia de Contexto e Memória Semântica",
+   "Engenharia de Contexto e sumarização de histórico"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade   ––– Descrição ––– Quer construir soluções com IA Generativa mas se frustra com a fragilidade dos LLMs? Descubra a Engenharia de Contexto, a disciplina essencial que vai além da engenharia de prompt para criar Agentes de IA verdadeiramente inteligentes e eficientes.   Neste vídeo, você vai entender por que os modelos de linguagem se \"distraem\" com contextos longos, como a performance pode degradar, e qual a solução para criar s",
+  "transcript_words": 16435
+ },
+ {
+  "id": "iXZ8xZeKKng",
+  "title": "Is your AI agent bad? You're not alone!",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=iXZ8xZeKKng",
+  "chapters": [
+   "Introdução ",
+   "Insights da experiência da Anthropic ",
+   "Entendendo o Agente da Anthropic ",
+   "As ferramentas dos Agentes da Anthropic ",
+   "Alucinações do Agente da Anthropic ",
+   "O momento da indústria de IA",
+   "Soluções",
+   "A era dos resultados",
+   "Atenção iniciantes em Agentes de IA e automação"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade Artigo original: https://www.anthropic.com/research/project-vend-1  ––– Descrição ––– Seu agente de IA está falhando ou não entrega os resultados esperados? Você não está sozinho.   Neste vídeo, mergulhamos fundo na realidade da construção de soluções com IA generativa, analisando um estudo de caso da Anthropic que revela por que um de seus agentes de IA que faz uso do Claude 3.7 falhou.   Discutimos os desafios mais comuns que ",
+  "transcript_words": 0
+ },
+ {
+  "id": "vCUZxWFz1nA",
+  "title": "Como AUTOMATIZO a Análise de Mídias Sociais com IA (Python + Langchain + Kestra)",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=vCUZxWFz1nA",
+  "chapters": [
+   "Introdução",
+   "Apresentando a automação ",
+   "Como a automação funciona ",
+   "Vibe coding em automação ",
+   "Vibe Marketing e automação ",
+   "Outros tipos de automação em negócios ",
+   "Apresentando Automação com python e o Kestra ",
+   "Verificando os dados no Supabase ",
+   "Insights de marketing com Langchain ",
+   "Construa o que quiser. Foque nos fundamentos "
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade  ––– Descrição ––– Aprenda a construir uma automação completa de análise de mídias sociais usando o poder da IA Generativa com Python, LangChain e Kestra.   Neste tutorial prático e passo a passo, mostramos como ir além das ferramentas no-code e criar um sistema robusto: extraímos comentários e métricas da API do YouTube, processamos os dados com Python, armazenamos em um banco de dados (Supabase/PostgreSQL) e, o mais importante",
+  "transcript_words": 20670
+ },
+ {
+  "id": "YLVvZDip27s",
+  "title": "Create AI MULTI-AGENTS with Google ADK and LangGraph (Ready-made template)",
+  "duration_min": 16,
+  "url": "https://www.youtube.com/watch?v=YLVvZDip27s",
+  "chapters": [
+   "Introdução",
+   "Entendendo a estrutura do Google adk e do Langgraph",
+   "Arquitetura de Sistemas Multiagentes",
+   "Detalhes da documentação do Google adk",
+   "MultiAgentes com Langgraph",
+   "MultiAgentes com Google adk",
+   "Revisando o resultado do Langgraph",
+   "Tentando outra técnica com o Google adk"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade  ––– Descrição ––– Aprenda a construir soluções poderosas com IA generativa e domine a criação de Agentes de IA e MULTIAGENTES de IA, mesmo que você seja iniciante!   Neste vídeo, fazemos uma comparação detalhada entre LangGraph e o novo Google ADK (Agent Developer Kit), mostrando como criar workflows de IA com múltiplos agentes (supervisor, gerador de ideias, refinador).   Descubra as diferenças, veja um review prático e entend",
+  "transcript_words": 14360
+ },
+ {
+  "id": "95P8eGRAeGg",
+  "title": "LANGCHAIN or LANGGRAPH. Which one to use? (Definitive guide)",
+  "duration_min": 14,
+  "url": "https://www.youtube.com/watch?v=95P8eGRAeGg",
+  "chapters": [
+   "Introdução",
+   "Um pouco da história do Langchain e Langgraph",
+   "DAG x StatefulGraph",
+   "Humano no Loop e Time Travel com Langgraph",
+   "Langchain como base para outras ferramentas",
+   "Agente React no Langchain e Langgraph",
+   "Usando Langchain e Langgraph juntos",
+   "Casos de uso do Langchain e do Langgraph ",
+   "Langgraph com interface visual",
+   "Outros frameworks para LLMs"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade  ––– Descrição ––– Quer construir soluções com IA Generativa mas está em dúvida entre LangChain e LangGraph?   Este guia definitivo é para você, desenvolvedor, empreendedor, ou profissional buscando aprender mais sobre Inteligência Artificial, mesmo sendo iniciante!   Entenda as diferenças fundamentais entre o sequencial LangChain, ideal para pipelines e integrações com LLMs, e o flexível LangGraph, perfeito para criar agentes I",
+  "transcript_words": 0
+ },
+ {
+  "id": "8TgIEzyIgmA",
+  "title": "Esse é o FUTURO da AUTOMAÇÃO de NEGÓCIOS (Python + Langchain + Kestra)",
+  "duration_min": 22,
+  "url": "https://www.youtube.com/watch?v=8TgIEzyIgmA",
+  "chapters": [
+   "Introdução",
+   "Comparando ferramentas de automação",
+   "O que é o Kestra?",
+   "Automação com um script em python e trigger",
+   "Automação com um script python modularizado",
+   "Automação com um script python clonado do github e langchain",
+   "O oceano azul"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Lista de espera aberta): https://www.rhawk.pro/comunidade  ––– Descrição ––– Explore o futuro da automação de negócios e aprenda como construir soluções robustas com IA Generativa neste vídeo essencial para desenvolvedores, empreendedores e profissionais (mesmo iniciantes!) que desejam dominar a Inteligência Artificial e Automação.   Descubra como Python, Langchain e a poderosa plataforma de orquestração Kestra podem levar suas automações a um novo nível, superando as limitações de fer",
+  "transcript_words": 19535
+ },
+ {
+  "id": "x4ZYrtpndvM",
+  "title": "How to LEAD Generative AI and Automation Projects (A Practical Guide)",
+  "duration_min": 27,
+  "url": "https://www.youtube.com/watch?v=x4ZYrtpndvM",
+  "chapters": [
+   "Introdução",
+   "Conhecendo o framework RICE ",
+   "Entendimento de um Líder de Projetos de IA generativa e Automação",
+   "Adaptando o framework para Projetos de IA generativa e Automação",
+   "Recursos e o ciclo de Hype em Projetos de IA generativa e Automação",
+   "Estratégia na prática: Avaliando Projetos de IA generativa e Automação"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Aberta por tempo limitado): https://www.rhawk.pro/comunidade  ––– Descrição ––– Quer construir soluções com IA Generativa, mas se sente perdido com os custos, o esforço e a priorização de projetos?   Neste guia prático, aprenda o método RICE adaptado para projetos de IA Generativa e Automação de forma eficaz.   Descubra como priorizar, precificar e gerenciar iniciativas de Inteligência Artificial, avaliando impacto, alcance, confiança e esforço de cada solução.   Seja você um desenvolv",
+  "transcript_words": 22109
+ },
+ {
+  "id": "6C7XqfR2Qek",
+  "title": "Quer fazer Dinheiro com GenAI? PARE de cometer esses ERROS",
+  "duration_min": 19,
+  "url": "https://www.youtube.com/watch?v=6C7XqfR2Qek",
+  "chapters": [
+   "introdução",
+   "Email do CEO da Fiverr - A IA está chegando",
+   "Problema 1 - Inação",
+   "Problema 2 - A Ferramenta Mágica ",
+   "Problema 3 - Desconhecimento do território",
+   "Problema 4 - Excesso de Informação ",
+   "Problema 5 - Amante do Hype",
+   "A soluções - Os 3 caminhos para fazer dinheiro com GenAI"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Aberta por tempo limitado): https://www.rhawk.pro/comunidade  ––– Descrição ––– Sonha em trabalhar com IA Generativa (GenAI) mas está travado sem saber como começar?   Este vídeo é para você! Descubra os erros comuns que impedem desenvolvedores, empreendedores e profissionais, especialmente iniciantes em Inteligência Artificial, de construir soluções reais e ganhar dinheiro com IA.   Aprenda a superar o hype, focar nos fundamentos dos LLMs e da automação, entender o verdadeiro potencia",
+  "transcript_words": 15058
+ },
+ {
+  "id": "1B1KHOeEpAQ",
+  "title": "Agentes de IA vs Workflows: Qual Gera RESULTADO HOJE? (4 Exemplos práticos)",
+  "duration_min": 25,
+  "url": "https://www.youtube.com/watch?v=1B1KHOeEpAQ",
+  "chapters": [
+   "Introdução",
+   "Motivação: O lado ruim dos agentes de IA",
+   "O que são Workflows",
+   "O desafio para construir com LLMs",
+   "Workflow: Encadeamento de Prompts",
+   "Workflow: Avaliador-Otimizador",
+   "Workflow: Router",
+   "Workflow: Paralelização",
+   "Construir processo é o primeiro passo"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Aberta por tempo limitado): https://www.rhawk.pro/comunidade  ––– Descrição –––  Quer construir soluções com IA Generativa que realmente entregam resultados e são confiáveis, mesmo que você seja iniciante? Este vídeo é para você!   Desmistifiquei a diferença fundamental entre Agentes de IA e Workflows de IA, mostrando por que os workflows são a chave para criar sistemas robustos hoje.   Explore 4 exemplos práticos de padrões fundamentais – Encadeamento de Prompts, Avaliador/Otimizador,",
+  "transcript_words": 20956
+ },
+ {
+  "id": "LZoLvV7p25A",
+  "title": "Como CRIAR um Agente de IA RAG PERFEITO (5 passos)",
+  "duration_min": 34,
+  "url": "https://www.youtube.com/watch?v=LZoLvV7p25A",
+  "chapters": [
+   "Introdução",
+   "O que é uma RAG e qual a importância",
+   "RAGs de diferentes tipos",
+   "Agente de IA RAG",
+   "Passo 0. Entendendo os documentos; criando perguntas e respostas",
+   "Passo 1. ETL, chunking, embeddings e estratégias",
+   "Passo 2. Testando e melhorando o Retrieval. LLM as a Judge, Hyde e Busca Híbrida.",
+   "Passo 3. Testando o Agente com RAG e entendendo o comportamento do Agente",
+   "Passo 4. Engenharia de Prompt e mais testes",
+   "Você também pode construir agentes profissionais"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo gratuito e exclusivo : https://www.rhawk.pro/ Comunidade (Aberta por tempo limitado): https://www.rhawk.pro/comunidade  ––– Descrição ––– Quer construir soluções de IA Generativa e Agentes RAG que realmente funcionam, mesmo sendo iniciante?   Muitos tutoriais mostram o \"pior tipo de RAG\". Neste vídeo, descubra o framework de 5 passos para criar um Agente de IA RAG PERFEITO, ideal para desenvolvedores, empreendedores e qualquer profissional buscando aprender IA e construir aplicações robustas.   Aprenda desde a coleta e entendimento de dados, ",
+  "transcript_words": 29912
+ },
+ {
+  "id": "Xr-IWF4GIiU",
+  "title": "Seu Agente de IA É BOM MESMO? Conheça a técnica LLM as a Judge",
+  "duration_min": 25,
+  "url": "https://www.youtube.com/watch?v=Xr-IWF4GIiU",
+  "chapters": [
+   "Introdução",
+   "Demonstração do Agentes de IA e LLM as a Judge",
+   "Entendendo o código do agente e o Langgraph",
+   "Por que qualidade é Importante?",
+   "Entendendo os resultados",
+   "O que é LLM as a Judge afinal?",
+   "Comentando o Paper do LLM as a Judge e o problema do low code",
+   "Engenheiro x Cientista x Comunicador/Vendedor no mundo de IA",
+   "Resultados no LangSmilth",
+   "Você também pode construir"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo : https://www.rhawk.pro/ Comunidade (Início 08/05/2024): https://www.rhawk.pro/comunidade  ––– Descrição ––– Seu agente de IA é realmente bom? Descubra como avaliar objetivamente a qualidade das suas soluções de IA generativa com a poderosa técnica \"LLM as a Judge\".   Neste vídeo, uso langgraph e demonstro como usar  LLM para comparar respostas de diferentes modelos (como Gemini, Deepseek e GPT-4) ou prompts, automatizar testes e eliminar o viés na avaliação, garantindo que seu agente de IA entregue os melhores resultados.   Ideal p",
+  "transcript_words": 20355
+ },
+ {
+  "id": "ObX84gnxdHM",
+  "title": "CRIE seu Agente de IA Profissional  - Da Ideia à Nuvem (Masterclass)",
+  "duration_min": 33,
+  "url": "https://www.youtube.com/watch?v=ObX84gnxdHM",
+  "chapters": [
+   "Introdução",
+   "A ideia. Entendendo o objetivo e desenhando a solução",
+   "Código do Agente ReAct",
+   "Langsmith",
+   "Interface para o cliente",
+   "API e integração",
+   "Checkpointer com POstgres + Docker",
+   "Código da API (FastAPI)",
+   "Prometheus e Grafana",
+   "Montando a sua equipe",
+   "Código Docker",
+   "Analisando os dados do checkpointer",
+   "Executando em sua VPS",
+   "Você também pode construir"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo : https://www.rhawk.pro/ Comunidade (Início 08/05/2024): https://www.rhawk.pro/comunidade  ––– Descrição ––– Quer construir e implantar soluções de IA generativa profissionais, mas não sabe por onde começar? Esta masterclass completa guia você.  Esse vídeo vai desde a ideia inicial à implantação na nuvem (deploy), cobrindo tudo que você precisa para criar soluções de IA Generativa robustas e monetizáveis.   Ideal para desenvolvedores e empresários que desejam entrar no mundo da Inteligência Artificial.   Nesse vídeo exploro  como cr",
+  "transcript_words": 28154
+ },
+ {
+  "id": "ODzB91DWYPg",
+  "title": "I BUILT an AI Agent that remembers EVERYTHING (GPT-4o mini + LangGraph)",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=ODzB91DWYPg",
+  "chapters": [
+   "Introdução",
+   "O agente de IA em funcionamento - Banco de dados e Respostas",
+   "O passado e o futuro da Memória de Agentes de IA",
+   "Explorando as ferramentas dos Agentes de IA e o código",
+   "A estrutura do projeto",
+   "Mais exemplos da memória e Agente em funcionamento",
+   "Como a busca semântica funciona na prática",
+   "Você também pode criar com IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo(em breve) : https://www.rhawk.pro/ Comunidade: https://www.rhawk.pro/comunidade ––– Descrição ––– Descubra como construir um Agente de IA que realmente 'lembra de tudo' neste tutorial prático usando o novo GPT o4-Mini, LangGraph e PostgreSQL.  Se você é desenvolvedor, empresário ou iniciante querendo aprender IA e construir soluções com IA generativa, este vídeo é para você.   Demonstro  a criação de um agente de gerenciamento de projetos (Projeto Fênix) com memória persistente, explicando como ele utiliza embeddings e busca semânti",
+  "transcript_words": 16768
+ },
+ {
+  "id": "9bSzZ-9eUkM",
+  "title": "NOVA ERA dos Agentes de IA: SAIA do básico com Langgraph (Guia Prático)",
+  "duration_min": 20,
+  "url": "https://www.youtube.com/watch?v=9bSzZ-9eUkM",
+  "chapters": [
+   "Introdução",
+   "O que é o Langgraph",
+   "Low-code vs. Langgraph",
+   "Construindo um agente de IA react com langgraph",
+   "Como testar o agente",
+   "Langsmith",
+   "Demonstração do Agente com busca na Internet",
+   "A verdade sobre construir Agentes de IA Profissionais"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo : https://www.rhawk.pro/  ––– Descrição ––– Pronto para construir agentes de IA profissionais e ir além do básico com IA Generativa?   Este vídeo é o seu guia prático para o LangGraph, um framework poderoso construído sobre o LangChain, essencial para criar soluções de IA robustas e escaláveis.   Descubra por que o LangGraph supera as limitações das ferramentas low-code, oferecendo maior customização, escalabilidade e observabilidade.   Ideal para desenvolvedores, empresários e iniciantes em IA que buscam aprender inteligência artif",
+  "transcript_words": 18131
+ },
+ {
+  "id": "ZqlpCliftQg",
+  "title": "Como CRIAR seu servidor MCP (Fácil)",
+  "duration_min": 23,
+  "url": "https://www.youtube.com/watch?v=ZqlpCliftQg",
+  "chapters": [
+   "Introdução",
+   "O que é o MCP",
+   "Servidor MCP simples",
+   "Servidor MCP mais rico",
+   "Agente MCP",
+   "Você também pode criar com IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo(em breve) : https://www.rhawk.pro/  ––– Descrição ––– Aprenda a criar seu próprio servidor MCP (Model Context Protocol) neste tutorial passo a passo, ideal para desenvolvedores, empreendedores, profissionais e iniciantes em IA generativa que desejam construir soluções inovadoras.   Descubra como um MCP simplifica a integração de ferramentas para seus agentes de IA, veja como usá-lo com editores populares como Cursor e Windsurf, e aprenda a implementá-lo em seus próprios agentes customizados usando Python e LangGraph.   Este vídeo de",
+  "transcript_words": 19044
+ },
+ {
+  "id": "maxMAHJZ0tg",
+  "title": "Building MULTI-AGENT Systems with OpenAI SDK",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=maxMAHJZ0tg",
+  "chapters": [
+   "Introdução",
+   "O que são Agentes de IA e Multiagentes de afinal?",
+   "Demonstração do FastMarketing",
+   "Explorando a Agentes SDK da openAI e streamlit",
+   "Logs do Agentes SDK",
+   "Você também pode criar com IA"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo(em breve) : https://www.rhawk.pro/  ––– Descrição ––– Quer construir soluções reais com IA Generativa e ir além das ferramentas no-code?   Este vídeo é o seu guia prático para criar Sistemas Multiagentes poderosos usando o OpenAI SDK (Agents SDK), mesmo que você seja iniciante.   Aprenda os conceitos fundamentais por trás dos agentes de IA, como equipá-los com ferramentas essenciais (como a busca na web integrada e funções Python personalizadas) e veja uma demonstração passo a passo da construção de um sistema com um agente coordena",
+  "transcript_words": 15229
+ },
+ {
+  "id": "fnBNIZPkInc",
+  "title": "COMO CRIAR IMAGENS COM INTELIGÊNCIA ARTIFICIAL (Google Gemini)",
+  "duration_min": 18,
+  "url": "https://www.youtube.com/watch?v=fnBNIZPkInc",
+  "chapters": [
+   "Introdução",
+   "Apresentando o novo modelo de IA",
+   "Exemplo usando o Google AI Studio",
+   "Uso da API e explicação de como construir um sistema com LLMs",
+   "Muitos Exemplos e técnicas de prompt",
+   "Como automatizar a criação de criativos"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo(em breve) : https://www.rhawk.pro/  ––– Descrição ––– Crie Imagens Incríveis com IA do Google: Guia Completo para Iniciantes!   Descubra o poder da geração de imagens por Inteligência Artificial com a novíssima ferramenta do Google! Este vídeo é perfeito para quem está começando na área de IA e quer aprender a criar visuais impressionantes de forma fácil e rápida, mesmo sem experiência prévia.   Nesse vídeo mostro o passo a passo para usar o Google AI Studio e a API Gemini Flash para gerar imagens criativas para diversas finalidades",
+  "transcript_words": 15529
+ },
+ {
+  "id": "EKGypMLzD3M",
+  "title": "AUTOMAÇÃO em 2025: DOMINE o Novo Jogo",
+  "duration_min": 22,
+  "url": "https://www.youtube.com/watch?v=EKGypMLzD3M",
+  "chapters": [
+   "Introdução",
+   "O mercado de automação em 2025",
+   "Habilidades Técnicas: Lógica de programação e ETL",
+   "Habilidades Técnicas: Inteligência Artificial e Infraestrutura",
+   "Processos e qualidade",
+   "Negócios"
+  ],
+  "desc_head": "––– Recursos & Educação ––– Tenha acesso a conteúdo exclusivo(em breve) : https://www.rhawk.pro/  --- Quer ter sucesso com automação de negócios em 2025?   Descubra as habilidades essenciais para dominar o mercado de automação e se destacar da concorrência!   Este vídeo é um guia completo para desenvolvedores e empreendedores que desejam iniciar ou aprimorar seus conhecimentos em automação, mesmo sem experiência prévia.   Explore como a inteligência artificial e novas ferramentas como n8n estão transformando o cenário, exigindo mais do que apenas templates.   Aprenda sobre lógica de programaçã",
+  "transcript_words": 0
+ },
+ {
+  "id": "o1BqdXblTeo",
+  "title": "COMO CONSTRUIR AGENTES DE IA (sem hype)",
+  "duration_min": 27,
+  "url": "https://www.youtube.com/watch?v=o1BqdXblTeo",
+  "chapters": [],
+  "desc_head": "––– Capítulos––– Intro 0:00 Blocos Fundamentais 3:30 Padrões 6:22 Princípios Fundamentais 23:09  ––– Recursos no Vídeo––– https://www.anthropic.com/research/building-effective-agents  ––– Mais Conteúdo ––– Receba conteúdo exclusivo : https://www.rhawk.pro/  ––– Social ––– Instagram:   / rhawk.pro #agentesdeia   A melhor agência de IA, Automação e Analytics:  http://simplework.ai",
+  "transcript_words": 20301
+ }
+]
