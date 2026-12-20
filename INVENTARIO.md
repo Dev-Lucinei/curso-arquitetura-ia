@@ -65,3 +65,13 @@ Nenhuma variável de ambiente é lida pelo código (`process.env`/`os.environ` s
 ## 7. Busca de segredos
 
 Busca executada em todos os arquivos do pacote por `api_key|secret|password|passwd|token|private_key|BEGIN PRIVATE` (exceto `.git` e `bun.lock`): **nenhum segredo encontrado**. Os únicos acertos são conteúdo do curso (título do vídeo "The Secret of Claude Code…" e a palavra "tokens" no sentido de tokens de LLM).
+
+## Adendo 2026-12-19 — curso-local (versão fiel executável)
+
+- `curso-local/src/App.tsx` e `theme.css` — copiados do clone `espaco/`, sem SDK
+- `curso-local/src/api.ts` — progresso em localStorage, mesma interface das ações
+- `curso-local/src/main.tsx` — QueryClient próprio, sem SafeAreaTopScrim
+- `curso-local/build.mjs` — Bun.build + Tailwind CLI → `dist/` (ignorado no Git)
+- `curso-local/servir.py` — servidor stdlib em 127.0.0.1:8766
+- `curso-local/package.json`/`bun.lock` — dependências públicas (React, React Query, Tailwind)
+- `espaco/` permanece intacto como referência byte a byte do espaço

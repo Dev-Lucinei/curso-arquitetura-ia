@@ -113,3 +113,13 @@ python3 -m unittest discover -s tests -v
   lidas do JSON.
 - **Progresso local**: sem conta nem backend; exportar/importar é trabalho
   futuro consciente, não lacuna escondida.
+
+## Versão fiel local (`curso-local/`)
+
+Uma versão só, a fiel: `curso-local/` é o clone do espaço (`espaco/`,
+intacto como referência) com os 4 pontos do `@hatch/space-sdk` trocados
+por equivalentes locais — `api.ts` sobre localStorage, `main.tsx` com
+QueryClient próprio e sem SafeAreaTopScrim, `build.mjs` com Bun.build +
+Tailwind CLI, e as ações de progresso sem servidor. Build gera `dist/`
+estático servido por `servir.py` (stdlib) em 127.0.0.1:8766. O `app/`
+stdlib é legado simplificado.

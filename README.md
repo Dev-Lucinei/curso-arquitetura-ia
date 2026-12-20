@@ -8,13 +8,26 @@ recuperação, diagrama de fluxo clicável, vídeos com o conteúdo de cada um l
 abaixo dele, exemplo resolvido, lacunas, cenário de decisão, laboratório
 corrigido e aceite com quiz de saída. Progresso salvo por capítulo.
 
-## Como rodar (sem dependências, só Python 3.11+)
+## Como rodar local (versão fiel, igual ao espaço)
+
+Requisitos: Bun (ou Node 20+) e Python 3.11+.
 
 ```bash
-python3 scripts/build_data.py        # gera app/data/chapters.json do CURSO.md
-python3 app/server.py                # abra http://127.0.0.1:8766
+cd curso-local
+bun install
+bun run build
+python3 servir.py                    # abra http://127.0.0.1:8766
+```
+
+Progresso salvo no navegador (localStorage), sem servidor de dados.
+Detalhes e os 4 pontos de adaptação do SDK: `curso-local/README.md`.
+
+## Versão simplificada (legado, só Python)
+
+```bash
+python3 scripts/build_data.py
+python3 app/server.py                # http://127.0.0.1:8766
 python3 -m unittest discover -s tests -v
-python3 labs/corretores.py --listar  # corretores dos laboratórios no terminal
 ```
 
 ## Arquitetura
@@ -27,7 +40,8 @@ dados, modelo de progresso e como adicionar capítulo: `docs/ARQUITETURA.md`.
 
 ## Estrutura
 
-- `app/` — aplicação interativa (15 capítulos, progresso em localStorage)
+- `curso-local/` — **versão principal**: clone do espaço adaptado para rodar local, fiel ao original
+- `app/` — versão simplificada legada (stdlib, conteúdo gerado do CURSO.md)
 - `scripts/build_data.py` — gera os dados do curso a partir do `CURSO.md`
 - `labs/` — corretores dos laboratórios por capítulo
 - `docs/ARQUITETURA.md` — arquitetura do sistema com diagramas Mermaid
