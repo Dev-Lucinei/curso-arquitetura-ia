@@ -1,0 +1,1 @@
+{"dependencies":{"@tanstack/react-query":"5.100.10","react":"19.2.5","react-dom":"19.2.5"},"devDependencies":{"@tailwindcss/cli":"4.1.13","tailwindcss":"4.1.13","typescript":"5.6.3"},"name":"curso-arquitetura-ia-local","private":true,"scripts":{"build":"bun run build.mjs","dev":"bun run build.mjs && python3 servir.py"},"type":"module"}
